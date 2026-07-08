@@ -1,8 +1,8 @@
 # Example: papers citing Best & Holmes (2010)
 
-This is the worked example bundled with `corpus-analytics`. It was the tool's
-original use case (S4PXchange Task 2.1): a systematic-review corpus of papers
-that cite Best & Holmes (2010) on the science-for-policy interface.
+This is the worked example bundled with `corpus-analytics`: a systematic-review
+corpus of papers that cite Best & Holmes (2010) on the science-for-policy
+interface.
 
 - `analysis.yaml` — the config: four concept clusters (A: S4P interface, B:
   systemic, C: learning/reflexivity, D: enabling conditions) and the three
