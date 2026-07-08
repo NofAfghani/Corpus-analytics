@@ -21,3 +21,10 @@ corpus-analytics run "examples/best_holmes/data/scopus_export_Jul 6-2026.csv" \
 
 Expected: 371 papers analysed; categories relational 118 / unclassified 125 /
 systemic 68 / linear 34 / mixed 26; 11 papers flagged by the screening rule.
+
+## Sample outputs
+
+`output/` holds a committed run of the command above, so you can see what the
+tool produces (report, enriched CSV, topics, charts, association tables)
+without running it yourself. Start with `output/summary_report.md`.
+

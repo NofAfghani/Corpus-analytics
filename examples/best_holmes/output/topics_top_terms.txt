@@ -1,0 +1,6 @@
+Topic 0 (93 papers): evidence, health, policy, knowledge, decision, implementation, evaluation, practice, public, kt, methods, public health
+Topic 1 (78 papers): knowledge, exchange, knowledge exchange, change, care, strategies, available, practice, management, ke, climate, evaluation
+Topic 2 (40 papers): health, knowledge, policy, systems, evidence, evaluation, methods, framework, social, approaches, action, impacts
+Topic 3 (83 papers): policy, evidence, knowledge, practice, systems, engagement, impact, education, implementation, process, mobilisation, policy practice
+Topic 4 (47 papers): policy, systems, thinking, health, framework, practice, network, systems thinking, development, care, level, knowledge
+Topic 5 (30 papers): health, knowledge, development, practice, education, work, evidence, complexity, stem, academic, learning, school
