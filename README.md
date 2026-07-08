@@ -1,5 +1,9 @@
 # corpus-analytics
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
+![Status: alpha](https://img.shields.io/badge/status-alpha-orange.svg)
+
 Configurable bibliometric analytics for a **citing corpus**. Point it at a
 Scopus CSV export and a YAML config describing your themes, and it produces
 descriptive statistics, concept-cluster scores, a rule-based category label per
