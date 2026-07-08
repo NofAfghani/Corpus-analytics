@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+          pip install ruff
+
+      - name: Lint (ruff)
+        run: ruff check corpus_analytics
+
+      - name: Smoke test — run the bundled example
+        run: |
+          corpus-analytics run "examples/best_holmes/data/scopus_export_Jul 6-2026.csv" \
+            --config examples/best_holmes/analysis.yaml --outdir ci_output
+
+      - name: Verify expected outputs
+        run: |
+          test -f ci_output/summary_report.md
+          test -f ci_output/corpus_enriched.csv
+          grep -q "Papers analysed: \*\*371\*\*" ci_output/summary_report.md
+          echo "Smoke test passed: 371 papers analysed."

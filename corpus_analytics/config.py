@@ -81,7 +81,8 @@ class Config:
         if not self.categories:
             raise ValueError("config: 'categories' must define at least one category.")
         cluster_names = set(self.concept_clusters)
-        unknown = (set(self.screening.require_all) | set(self.screening.require_any)) - cluster_names
+        referenced = set(self.screening.require_all) | set(self.screening.require_any)
+        unknown = referenced - cluster_names
         if unknown:
             raise ValueError(
                 "config: screening rule references unknown cluster(s): "
