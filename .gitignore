@@ -1,0 +1,19 @@
+# Pre-refactor reference files (kept locally, not tracked)
+s4p-corpus-analytics.py
+/scopus_export_*.csv
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Analysis outputs
+analytics_output/
+
+# IDE / OS
+.idea/
+.DS_Store
+Thumbs.db

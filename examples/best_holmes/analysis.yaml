@@ -1,0 +1,201 @@
+# Example analysis config: papers citing Best & Holmes (2010).
+#
+# This is the vocabulary that ships as the worked example for the
+# corpus-analytics tool. Copy it and edit the word lists for your own corpus.
+#
+# Term matching is whole-word and case-insensitive: "trust" will NOT match
+# inside "distrust". Entries listed under `stem_terms` are the exception —
+# they match word-initially with no trailing boundary, so "reflexiv" also
+# catches "reflexivity" and "reflexive".
+
+name: "Papers citing Best & Holmes (2010)"
+
+# Thematic term groups (was CLUSTERS). Scored per paper; also drive screening.
+concept_clusters:
+  A_s4p_interface:
+    - "science for policy"
+    - "science-policy interface"
+    - "science policy interface"
+    - "science-policy interaction"
+    - "evidence-informed policymaking"
+    - "evidence-informed policy"
+    - "evidence-based policy"
+    - "eipm"
+    - "knowledge for policy"
+    - "research utilization"
+    - "research utilisation"
+    - "research uptake"
+    - "scientific advice"
+    - "policy advice"
+  B_systemic:
+    - "systems thinking"
+    - "systemic approach"
+    - "complex systems"
+    - "complexity"
+    - "multi-level governance"
+    - "multilevel governance"
+    - "cross-sectoral"
+    - "interdisciplinary"
+    - "knowledge ecosystem"
+    - "s4p ecosystem"
+    - "leverage points"
+    - "systemic change"
+    - "transformative policy"
+    - "transformation"
+    - "systems change"
+  C_learning:
+    - "mutual learning"
+    - "co-learning"
+    - "organizational learning"
+    - "organisational learning"
+    - "reflexivity"
+    - "reflexive governance"
+    - "reflexive"
+    - "double-loop learning"
+    - "community of practice"
+    - "communities of practice"
+    - "knowledge co-production"
+    - "co-production"
+    - "coproduction"
+    - "co-creation"
+    - "cocreation"
+    - "transdisciplinary"
+    - "boundary object"
+    - "institutional logic"
+    - "utilization-focused evaluation"
+  D_conditions:
+    - "enabling conditions"
+    - "facilitator"
+    - "barrier"
+    - "capacity building"
+    - "capacity-building"
+    - "absorptive capacity"
+    - "trust"
+    - "credibility"
+    - "legitimacy"
+    - "knowledge brokerage"
+    - "knowledge broker"
+    - "boundary organization"
+    - "boundary organisation"
+    - "boundary spanning"
+    - "intermediary"
+    - "intermediaries"
+
+# Classification scheme (was MODEL_TERMS): the three S4P models from
+# Best & Holmes (2010). Each paper is labelled by its dominant category.
+categories:
+  linear:
+    - "knowledge transfer"
+    - "research uptake"
+    - "dissemination"
+    - "diffusion"
+    - "knowledge translation"
+    - "uptake of evidence"
+    - "one-way"
+    - "transfer of knowledge"
+    - "supply and demand"
+    - "push"
+    - "pull"
+  relational:
+    - "productive interaction"
+    - "partnership"
+    - "network"
+    - "collaboration"
+    - "relationship"
+    - "sharing of knowledge"
+    - "knowledge sharing"
+    - "co-production"
+    - "coproduction"
+    - "co-creation"
+    - "trust"
+    - "engagement"
+    - "interaction"
+    - "knowledge exchange"
+    - "brokerage"
+    - "knowledge broker"
+    - "boundary organization"
+    - "boundary organisation"
+  systemic:
+    - "systems thinking"
+    - "systemic"
+    - "complex system"
+    - "complexity"
+    - "feedback"
+    - "self-organis"
+    - "self-organiz"
+    - "whole system"
+    - "system-level"
+    - "leverage point"
+    - "ecosystem"
+    - "multi-level"
+    - "transformative"
+    - "systems approach"
+    - "adaptive system"
+
+# A paper is labelled "mixed" when the runner-up category scores at least
+# this fraction of the top category.
+mixed_threshold: 0.6
+
+# Prefix/stem terms: match word-initially, allowed to continue.
+stem_terms:
+  - "self-organis"
+  - "self-organiz"
+  - "reflexiv"
+
+# Terms tracked over time in the trend plot.
+trend_terms:
+  - "co-production"
+  - "reflexiv"
+  - "systems thinking"
+  - "knowledge broker"
+  - "community of practice"
+  - "knowledge transfer"
+  - "trust"
+
+# Screening heuristic (was the I1 rule): flag papers in cluster A that also
+# touch at least one of B, C, D.
+screening:
+  require_all: ["A_s4p_interface"]
+  require_any: ["B_systemic", "C_learning", "D_conditions"]
+
+# Extra stopwords for the topic model, on top of scikit-learn's English list.
+# (Omit this section to use the tool's built-in default list.)
+extra_stopwords:
+  - "paper"
+  - "study"
+  - "article"
+  - "research"
+  - "findings"
+  - "results"
+  - "based"
+  - "using"
+  - "used"
+  - "use"
+  - "approach"
+  - "analysis"
+  - "data"
+  - "abstract"
+  - "copyright"
+  - "elsevier"
+  - "rights"
+  - "reserved"
+  - "author"
+  - "authors"
+  - "purpose"
+  - "design"
+  - "methodology"
+  - "originality"
+  - "value"
+  - "emerald"
+  - "taylor"
+  - "francis"
+  - "springer"
+  - "wiley"
+  - "sage"
+  - "publishing"
+  - "ltd"
+  - "informa"
+  - "group"
+  - "doi"
+  - "org"
+  - "https"
