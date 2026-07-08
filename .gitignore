@@ -1,5 +1,5 @@
 # Pre-refactor reference files (kept locally, not tracked)
-s4p-corpus-analytics.py
+old/
 /scopus_export_*.csv
 
 # Python
