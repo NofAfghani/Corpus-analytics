@@ -15,6 +15,11 @@ the screening rule — lives in an editable YAML file, so the same tool works fo
 any literature. The bundled example (`examples/best_holmes/`) analyses papers
 citing Best & Holmes (2010) on science-for-policy; copy it as a starting point.
 
+> **New to this / not using Claude Code?** See
+> [`docs/GUIDE.md`](docs/GUIDE.md) for a detailed step-by-step walkthrough —
+> installing Python, exporting from Scopus, where to store your corpus, writing
+> the config section by section, running, and reading the outputs.
+
 ## Install
 
 ```bash
