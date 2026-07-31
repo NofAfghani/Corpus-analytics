@@ -3,7 +3,7 @@
 Input file: `examples\best_holmes\data\scopus_export_Jul 6-2026.csv`  |  Papers analysed: **371**
 
 ## Screening
-- Flagged as likely relevant: **11** (3%)
+- Flagged as likely relevant: **32** (9%)
 
 ## Category classification (first pass, rule-based)
 - unclassified: 125 (34%)
@@ -17,9 +17,6 @@ Input file: `examples\best_holmes\data\scopus_export_Jul 6-2026.csv`  |  Papers 
 
 ## Concept-cluster coverage
 - A_s4p_interface: present in 9% of papers
-- B_systemic: present in 24% of papers
-- C_learning: present in 11% of papers
-- D_conditions: present in 14% of papers
 
 ## Most-cited papers in the corpus (snowballing candidates)
 - (570 citations, 2011) 10.2105/AJPH.2011.300193

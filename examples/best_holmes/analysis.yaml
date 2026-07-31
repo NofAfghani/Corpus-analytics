@@ -27,59 +27,7 @@ concept_clusters:
     - "research uptake"
     - "scientific advice"
     - "policy advice"
-  B_systemic:
-    - "systems thinking"
-    - "systemic approach"
-    - "complex systems"
-    - "complexity"
-    - "multi-level governance"
-    - "multilevel governance"
-    - "cross-sectoral"
-    - "interdisciplinary"
-    - "knowledge ecosystem"
-    - "s4p ecosystem"
-    - "leverage points"
-    - "systemic change"
-    - "transformative policy"
-    - "transformation"
-    - "systems change"
-  C_learning:
-    - "mutual learning"
-    - "co-learning"
-    - "organizational learning"
-    - "organisational learning"
-    - "reflexivity"
-    - "reflexive governance"
-    - "reflexive"
-    - "double-loop learning"
-    - "community of practice"
-    - "communities of practice"
-    - "knowledge co-production"
-    - "co-production"
-    - "coproduction"
-    - "co-creation"
-    - "cocreation"
-    - "transdisciplinary"
-    - "boundary object"
-    - "institutional logic"
-    - "utilization-focused evaluation"
-  D_conditions:
-    - "enabling conditions"
-    - "facilitator"
-    - "barrier"
-    - "capacity building"
-    - "capacity-building"
-    - "absorptive capacity"
-    - "trust"
-    - "credibility"
-    - "legitimacy"
-    - "knowledge brokerage"
-    - "knowledge broker"
-    - "boundary organization"
-    - "boundary organisation"
-    - "boundary spanning"
-    - "intermediary"
-    - "intermediaries"
+
 
 # Classification scheme (was MODEL_TERMS): the three S4P models from
 # Best & Holmes (2010). Each paper is labelled by its dominant category.
@@ -152,11 +100,144 @@ trend_terms:
   - "knowledge transfer"
   - "trust"
 
-# Screening heuristic (was the I1 rule): flag papers in cluster A that also
-# touch at least one of B, C, D.
+# Screening heuristic: flag papers that hit the science-for-policy interface
+# cluster. `require_any` is empty, so that half of the rule is vacuously true.
 screening:
   require_all: ["A_s4p_interface"]
-  require_any: ["B_systemic", "C_learning", "D_conditions"]
+  require_any: []
+
+# Shortlist for `corpus-analytics vocab`. These are keywords the CORPUS itself
+# uses (derived from its author/index keyword fields), judged relevant to the
+# science-for-policy construct and grouped into tiers. The vocab stage reports
+# each one's paper count and whether the concept clusters above already match
+# it — i.e. what the current word lists are missing. Editing the clusters from
+# this evidence is a manual decision; nothing here feeds the `run` pipeline.
+#
+# Tiers, from most to least defensible as standalone search terms:
+#   1_core       directly names the research->policy relation
+#   2_mechanism  the intermediaries, roles and processes that enact it
+#   3_domain     health/clinical analogues (this corpus is health-services heavy)
+#   4_generic    relevant but high-noise; safe only as AND-partners
+#   5_systems    systemic-model vocabulary (belongs to `systemic`, not cluster A)
+#
+# Note: -is/-iz and hyphenation variants are listed separately because Scopus
+# keyword fields do not normalise them and their counts genuinely split.
+vocab_screen:
+  1_core:
+    - "knowledge mobilisation"
+    - "knowledge mobilization"
+    - "mobilisation"
+    - "knowledge translation"
+    - "integrated knowledge translation"
+    - "knowledge exchange"
+    - "knowledge transfer"
+    - "knowledge-to-action"
+    - "knowledge to action"
+    - "knowledge integration"
+    - "evidence use"
+    - "research use"
+    - "research evidence"
+    - "research impact"
+    - "evidence-informed practice"
+    - "evidence-informed decision-making"
+    - "evidence-informed decision making"
+    - "evidence-based policymaking"
+    - "evidence-based policy"
+    - "policy making"
+    - "policymaking"
+    - "policy-making"
+    - "policy development"
+    - "policy implementation"
+    - "policy analysis"
+    - "research policy"
+    - "science policy"
+    - "science communication"
+    - "academic-policy engagement"
+    - "public health policy"
+    - "information dissemination"
+    - "dissemination"
+    - "information use"
+    - "professional knowledge"
+  2_mechanism:
+    - "knowledge broker"
+    - "knowledge brokering"
+    - "knowledge intermediary"
+    - "co-production"
+    - "embedded research"
+    - "stakeholder engagement"
+    - "stakeholder participation"
+    - "participatory research"
+    - "participatory approach"
+    - "community-based participatory research"
+    - "transdisciplinary research"
+    - "collaborative research"
+    - "intersectoral collaboration"
+    - "interinstitutional relations"
+    - "interdisciplinary communication"
+    - "implementation science"
+    - "implementation"
+    - "diffusion of innovation"
+    - "knowledge management"
+    - "capacity building"
+    - "research capacity"
+    - "what works centre"
+    - "health technology assessment"
+    - "governance approach"
+    - "institutional framework"
+    - "research personnel"
+    - "scientists"
+  3_domain:
+    - "evidence based practice"
+    - "evidence-based practice"
+    - "evidence based medicine"
+    - "evidence-based medicine"
+    - "translational research"
+    - "translational medical research"
+    - "translational medicine"
+    - "health services research"
+    - "health research"
+    - "clinical practice guideline"
+    - "practice guideline"
+    - "practice gap"
+  4_generic:
+    - "policy"
+    - "public policy"
+    - "health policy"
+    - "health care policy"
+    - "evidence"
+    - "knowledge"
+    - "decision making"
+    - "decision-making"
+    - "clinical decision making"
+    - "medical decision making"
+    - "government"
+    - "stakeholder"
+    - "engagement"
+    - "impact"
+    - "learning"
+    - "network"
+    - "trust"
+    - "partnership"
+    - "collaboration"
+    - "cooperation"
+    - "cooperative behavior"
+    - "uncertainty"
+    - "wicked problem"
+    - "local government"
+    - "public sector"
+    - "public service"
+  5_systems:
+    - "systems thinking"
+    - "complexity"
+    - "complexity science"
+    - "complex adaptive system"
+    - "systems change"
+    - "systems analysis"
+    - "systems theory"
+    - "system theory"
+    - "systems integration"
+    - "adaptive management"
+    - "feedback system"
 
 # Extra stopwords for the topic model, on top of scikit-learn's English list.
 # (Omit this section to use the tool's built-in default list.)

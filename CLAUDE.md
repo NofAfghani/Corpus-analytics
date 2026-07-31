@@ -22,6 +22,10 @@ corpus-analytics run <csv> --config <analysis.yaml> [--outdir DIR] [--topics N] 
 # Bundled example (the behavior-parity baseline: 371 papers)
 corpus-analytics run "examples/best_holmes/data/scopus_export_Jul 6-2026.csv" \
     --config examples/best_holmes/analysis.yaml --outdir analytics_output
+
+# Vocabulary discovery: rank the corpus's own keywords, report which ones the
+# configured clusters miss. Separate from the pipeline; writes CSVs only.
+corpus-analytics vocab <csv> --config <analysis.yaml> [--outdir DIR]
 ```
 
 No test suite or linter is configured. Deps are pinned in `requirements.txt` and declared loosely in `pyproject.toml`.
@@ -39,6 +43,8 @@ The pipeline is a straight line in `corpus_analytics/pipeline.py:run_pipeline`; 
 - **Screening is a generic boolean rule** (`analyze.py:score_clusters`): `require_all` clusters must all be present AND at least one `require_any` cluster, producing `screening_flag`. (The Best & Holmes "I1" heuristic is just one instance of this.)
 
 - **Column resolution is alias-based** (`loading.py`). Scopus headers vary; `config.column_aliases` + `find_column()` map them onto canonical keys. The bundled example CSV has **no Title column**, so `load_corpus()` falls back to DOI/row-id and builds `text` from the abstract alone — a big driver of the "unclassified" rate.
+
+- **`vocab.py` runs the arrow backwards.** Every other stage asks "how often do my configured terms appear?"; `vocab` asks "what vocabulary does this corpus use, and what do my terms miss?" It counts author/index keywords by *document frequency*, then flags each `vocab_screen` term with `in_existing_cluster` (computed via the live cluster regexes, so indirect matches count as covered). Relevance judgement stays in YAML — the stage reports, it never edits clusters. Author and index keyword counts have different denominators; never sum them.
 
 - **Guardrails:** topic modelling skips under 20 papers; trend/venue plots skip when the needed columns are absent; matplotlib runs headless (`Agg`, set in `pipeline.py`).
 
