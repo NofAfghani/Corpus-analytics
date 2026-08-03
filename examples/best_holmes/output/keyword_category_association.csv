@@ -1,79 +1,79 @@
 category,keyword,papers_in_category,category_papers,within_category_rate,corpus_rate,lift,meets_min_papers
-linear,inquiry,2,30,0.0667,0.0073,9.13,False
 linear,palliative,2,30,0.0667,0.0073,9.13,False
 linear,translational scholarship,2,30,0.0667,0.0073,9.13,False
+linear,inquiry,2,30,0.0667,0.0073,9.13,False
 linear,whole systems change,1,30,0.0333,0.0036,9.13,False
-linear,evidence-informed practice change,1,30,0.0333,0.0036,9.13,False
 linear,innovation diffusion,1,30,0.0333,0.0036,9.13,False
+linear,evidence-informed practice change,1,30,0.0333,0.0036,9.13,False
 linear,interactive knowledge transfer,1,30,0.0333,0.0036,9.13,False
 linear,liaison and transfer centre,1,30,0.0333,0.0036,9.13,False
-linear,constitutive effect,1,30,0.0333,0.0036,9.13,False
 linear,ebpp,1,30,0.0333,0.0036,9.13,False
+linear,constitutive effect,1,30,0.0333,0.0036,9.13,False
 linear,knowledge use,1,30,0.0333,0.0036,9.13,False
 linear,chronic disease prevention,1,30,0.0333,0.0036,9.13,False
 linear,population health intervention research,1,30,0.0333,0.0036,9.13,False
 linear,caesarean section,1,30,0.0333,0.0036,9.13,False
 linear,shared decision making,1,30,0.0333,0.0036,9.13,False
-linear,representational science,1,30,0.0333,0.0036,9.13,False
 linear,heuristic,1,30,0.0333,0.0036,9.13,False
+linear,representational science,1,30,0.0333,0.0036,9.13,False
 linear,guidance,1,30,0.0333,0.0036,9.13,False
 linear,improvement,1,30,0.0333,0.0036,9.13,False
 linear,reporting,1,30,0.0333,0.0036,9.13,False
 linear,evaluation health care,1,30,0.0333,0.0036,9.13,False
 linear,r&d,1,30,0.0333,0.0036,9.13,False
 linear,conceptual framework,1,30,0.0333,0.0036,9.13,False
-linear,system attribute,1,30,0.0333,0.0036,9.13,False
 linear,multilevel approache,1,30,0.0333,0.0036,9.13,False
+linear,system attribute,1,30,0.0333,0.0036,9.13,False
 linear,systems method,1,30,0.0333,0.0036,9.13,False
 linear,funding agency,1,30,0.0333,0.0036,9.13,False
 linear,data,1,30,0.0333,0.0036,9.13,False
 linear,research intermediation,1,30,0.0333,0.0036,9.13,False
-linear,transfer,1,30,0.0333,0.0036,9.13,False
 linear,production,1,30,0.0333,0.0036,9.13,False
 linear,decision-maker,1,30,0.0333,0.0036,9.13,False
-linear,evidence-based decision making,1,30,0.0333,0.0036,9.13,False
+linear,transfer,1,30,0.0333,0.0036,9.13,False
 linear,health research funder,1,30,0.0333,0.0036,9.13,False
 linear,health research capacity building,1,30,0.0333,0.0036,9.13,False
-linear,traditional knowledge,1,30,0.0333,0.0036,9.13,False
+linear,evidence-based decision making,1,30,0.0333,0.0036,9.13,False
 linear,traditional medicine system,1,30,0.0333,0.0036,9.13,False
+linear,traditional knowledge,1,30,0.0333,0.0036,9.13,False
 linear,dissemination science,1,30,0.0333,0.0036,9.13,False
 linear,social policy,1,30,0.0333,0.0036,9.13,False
+linear,research approach,1,30,0.0333,0.0036,9.13,False
 linear,web-based intervention,1,30,0.0333,0.0036,9.13,False
 linear,patient education,1,30,0.0333,0.0036,9.13,False
-linear,research approach,1,30,0.0333,0.0036,9.13,False
 linear,knowledge user,1,30,0.0333,0.0036,9.13,False
-linear,intervention effectiveness,1,30,0.0333,0.0036,9.13,False
-linear,effectiveness,1,30,0.0333,0.0036,9.13,False
 linear,golf,1,30,0.0333,0.0036,9.13,False
-linear,continuous quality improvement,1,30,0.0333,0.0036,9.13,False
+linear,effectiveness,1,30,0.0333,0.0036,9.13,False
+linear,intervention effectiveness,1,30,0.0333,0.0036,9.13,False
 linear,primary health care,1,30,0.0333,0.0036,9.13,False
+linear,continuous quality improvement,1,30,0.0333,0.0036,9.13,False
 linear,quality of care,1,30,0.0333,0.0036,9.13,False
 linear,career development,1,30,0.0333,0.0036,9.13,False
-linear,dissemination and implementation research,1,30,0.0333,0.0036,9.13,False
 linear,early-stage investigator,1,30,0.0333,0.0036,9.13,False
-linear,early year,1,30,0.0333,0.0036,9.13,False
+linear,dissemination and implementation research,1,30,0.0333,0.0036,9.13,False
 linear,tacit knowledge,1,30,0.0333,0.0036,9.13,False
 linear,nh,1,30,0.0333,0.0036,9.13,False
 linear,oral health,1,30,0.0333,0.0036,9.13,False
 linear,childsmile,1,30,0.0333,0.0036,9.13,False
+linear,early year,1,30,0.0333,0.0036,9.13,False
+linear,vulnerable children,1,30,0.0333,0.0036,9.13,False
 linear,evidence-based policy and practice,1,30,0.0333,0.0036,9.13,False
 linear,knowledge portal,1,30,0.0333,0.0036,9.13,False
-linear,vulnerable children,1,30,0.0333,0.0036,9.13,False
 linear,consumer behavior,1,30,0.0333,0.0036,9.13,False
 linear,adoption,1,30,0.0333,0.0036,9.13,False
 linear,probability,1,30,0.0333,0.0036,9.13,False
 linear,path analysi,1,30,0.0333,0.0036,9.13,False
 linear,public health system,1,30,0.0333,0.0036,9.13,False
 linear,research-based evidence (rbe),1,30,0.0333,0.0036,9.13,False
-linear,research-to-practice,1,30,0.0333,0.0036,9.13,False
-linear,advanced research process,1,30,0.0333,0.0036,9.13,False
 linear,knowledge mobilisation (kmb),1,30,0.0333,0.0036,9.13,False
+linear,advanced research process,1,30,0.0333,0.0036,9.13,False
+linear,research-to-practice,1,30,0.0333,0.0036,9.13,False
 linear,entrepreneurial researcher,1,30,0.0333,0.0036,9.13,False
-linear,nursing standard,1,30,0.0333,0.0036,9.13,False
 linear,healthcare accreditation,1,30,0.0333,0.0036,9.13,False
 linear,measuring nursing care,1,30,0.0333,0.0036,9.13,False
-linear,academic perspective,1,30,0.0333,0.0036,9.13,False
+linear,nursing standard,1,30,0.0333,0.0036,9.13,False
 linear,knowledge utilisation,1,30,0.0333,0.0036,9.13,False
+linear,academic perspective,1,30,0.0333,0.0036,9.13,False
 linear,simulation,1,30,0.0333,0.0036,9.13,False
 linear,dissemination,3,30,0.1,0.0182,5.48,True
 linear,model,2,30,0.0667,0.0146,4.57,False
@@ -82,15 +82,15 @@ linear,social investment,1,30,0.0333,0.0073,4.57,False
 linear,evaluation use,1,30,0.0333,0.0073,4.57,False
 linear,research policy,1,30,0.0333,0.0073,4.57,False
 linear,health research,1,30,0.0333,0.0073,4.57,False
-linear,tool,1,30,0.0333,0.0073,4.57,False
-linear,health information,1,30,0.0333,0.0073,4.57,False
-linear,framework,1,30,0.0333,0.0073,4.57,False
 linear,evidence-informed policy-making,1,30,0.0333,0.0073,4.57,False
+linear,framework,1,30,0.0333,0.0073,4.57,False
+linear,health information,1,30,0.0333,0.0073,4.57,False
+linear,tool,1,30,0.0333,0.0073,4.57,False
 linear,health technology assessment,1,30,0.0333,0.0073,4.57,False
 linear,indigenou,1,30,0.0333,0.0073,4.57,False
 linear,diffusion of innovation,1,30,0.0333,0.0073,4.57,False
-linear,evidence-informed policy making,1,30,0.0333,0.0073,4.57,False
 linear,policy analysi,1,30,0.0333,0.0073,4.57,False
+linear,evidence-informed policy making,1,30,0.0333,0.0073,4.57,False
 linear,public policy,2,30,0.0667,0.0182,3.65,False
 linear,knowledge translation,9,30,0.3,0.0839,3.57,True
 linear,evidence-based practice,3,30,0.1,0.0292,3.43,True
@@ -119,56 +119,56 @@ linear,evidence,1,30,0.0333,0.0438,0.76,False
 linear,public health,1,30,0.0333,0.0584,0.57,False
 linear,knowledge mobilisation,1,30,0.0333,0.0912,0.37,False
 linear,systems thinking,1,30,0.0333,0.1204,0.28,False
-mixed,cameroon,1,19,0.0526,0.0036,14.42,False
 mixed,alignment work,1,19,0.0526,0.0036,14.42,False
-mixed,nigeria,1,19,0.0526,0.0036,14.42,False
 mixed,jordan,1,19,0.0526,0.0036,14.42,False
+mixed,cameroon,1,19,0.0526,0.0036,14.42,False
+mixed,nigeria,1,19,0.0526,0.0036,14.42,False
 mixed,learning processe,1,19,0.0526,0.0036,14.42,False
+mixed,instrumental and structural dynamic,1,19,0.0526,0.0036,14.42,False
 mixed,sustainable tourism indicator,1,19,0.0526,0.0036,14.42,False
 mixed,sustainable destination management,1,19,0.0526,0.0036,14.42,False
 mixed,conceptual,1,19,0.0526,0.0036,14.42,False
-mixed,instrumental and structural dynamic,1,19,0.0526,0.0036,14.42,False
-mixed,consultative process,1,19,0.0526,0.0036,14.42,False
 mixed,community strategy,1,19,0.0526,0.0036,14.42,False
 mixed,community disease control and prevention,1,19,0.0526,0.0036,14.42,False
 mixed,research uptake,1,19,0.0526,0.0036,14.42,False
-mixed,systems thinking (st),1,19,0.0526,0.0036,14.42,False
+mixed,consultative process,1,19,0.0526,0.0036,14.42,False
 mixed,strategic communication,1,19,0.0526,0.0036,14.42,False
 mixed,knowledge translation (kt),1,19,0.0526,0.0036,14.42,False
+mixed,systems thinking (st),1,19,0.0526,0.0036,14.42,False
 mixed,population health management,1,19,0.0526,0.0036,14.42,False
 mixed,health systems transformation,1,19,0.0526,0.0036,14.42,False
-mixed,participatory evaluation,1,19,0.0526,0.0036,14.42,False
 mixed,participatory health research,1,19,0.0526,0.0036,14.42,False
+mixed,participatory evaluation,1,19,0.0526,0.0036,14.42,False
 mixed,multidisciplinary,1,19,0.0526,0.0036,14.42,False
-mixed,mobilisation,1,19,0.0526,0.0036,14.42,False
-mixed,utilisation,1,19,0.0526,0.0036,14.42,False
-mixed,interdisciplinary,1,19,0.0526,0.0036,14.42,False
 mixed,engaged research,1,19,0.0526,0.0036,14.42,False
-mixed,research to practice,1,19,0.0526,0.0036,14.42,False
-mixed,diversity concern,1,19,0.0526,0.0036,14.42,False
-mixed,institutional change,1,19,0.0526,0.0036,14.42,False
+mixed,utilisation,1,19,0.0526,0.0036,14.42,False
+mixed,mobilisation,1,19,0.0526,0.0036,14.42,False
+mixed,interdisciplinary,1,19,0.0526,0.0036,14.42,False
 mixed,race/ ethnicity,1,19,0.0526,0.0036,14.42,False
+mixed,institutional change,1,19,0.0526,0.0036,14.42,False
+mixed,diversity concern,1,19,0.0526,0.0036,14.42,False
+mixed,research to practice,1,19,0.0526,0.0036,14.42,False
 mixed,low back pain,1,19,0.0526,0.0036,14.42,False
 mixed,stakeholder perspective,1,19,0.0526,0.0036,14.42,False
 mixed,street-level organisation,1,19,0.0526,0.0036,14.42,False
-mixed,group model building,1,19,0.0526,0.0036,14.42,False
 mixed,participatory simulation modelling,1,19,0.0526,0.0036,14.42,False
 mixed,gestational diabetes mellitu,1,19,0.0526,0.0036,14.42,False
-mixed,family,1,19,0.0526,0.0036,14.42,False
+mixed,group model building,1,19,0.0526,0.0036,14.42,False
 mixed,place-based disadvantage,1,19,0.0526,0.0036,14.42,False
+mixed,family,1,19,0.0526,0.0036,14.42,False
 mixed,service system,1,19,0.0526,0.0036,14.42,False
 mixed,particpatory systems mapping,1,19,0.0526,0.0036,14.42,False
 mixed,service provision,1,19,0.0526,0.0036,14.42,False
-mixed,europe,1,19,0.0526,0.0036,14.42,False
 mixed,evidence-based adoption,1,19,0.0526,0.0036,14.42,False
-mixed,quality assurance,1,19,0.0526,0.0036,14.42,False
-mixed,family support,1,19,0.0526,0.0036,14.42,False
 mixed,child care,1,19,0.0526,0.0036,14.42,False
+mixed,europe,1,19,0.0526,0.0036,14.42,False
+mixed,family support,1,19,0.0526,0.0036,14.42,False
+mixed,quality assurance,1,19,0.0526,0.0036,14.42,False
 mixed,community-based,1,19,0.0526,0.0036,14.42,False
-mixed,livelihood,1,19,0.0526,0.0036,14.42,False
 mixed,risk response,1,19,0.0526,0.0036,14.42,False
-mixed,climate risk,1,19,0.0526,0.0036,14.42,False
+mixed,livelihood,1,19,0.0526,0.0036,14.42,False
 mixed,indigenous knowledge,1,19,0.0526,0.0036,14.42,False
+mixed,climate risk,1,19,0.0526,0.0036,14.42,False
 mixed,health system,2,19,0.1053,0.0146,7.21,False
 mixed,evidence-informed practice,2,19,0.1053,0.0146,7.21,False
 mixed,sustainable development knowledge,1,19,0.0526,0.0073,7.21,False
@@ -194,8 +194,8 @@ mixed,literature review,1,19,0.0526,0.0146,3.61,False
 mixed,research utilisation,1,19,0.0526,0.0146,3.61,False
 mixed,stakeholder engagement,1,19,0.0526,0.0146,3.61,False
 mixed,implementation science,1,19,0.0526,0.0146,3.61,False
-mixed,education,1,19,0.0526,0.0146,3.61,False
 mixed,network,1,19,0.0526,0.0146,3.61,False
+mixed,education,1,19,0.0526,0.0146,3.61,False
 mixed,knowledge management,1,19,0.0526,0.0182,2.88,False
 mixed,partnership,1,19,0.0526,0.0182,2.88,False
 mixed,sustainability,1,19,0.0526,0.0182,2.88,False
@@ -218,8 +218,8 @@ relational,priority setting,2,97,0.0206,0.0073,2.82,False
 relational,engagement,2,97,0.0206,0.0073,2.82,False
 relational,research-policy engagement,2,97,0.0206,0.0073,2.82,False
 relational,epidemiology,2,97,0.0206,0.0073,2.82,False
-relational,translational research,2,97,0.0206,0.0073,2.82,False
 relational,education policy,2,97,0.0206,0.0073,2.82,False
+relational,translational research,2,97,0.0206,0.0073,2.82,False
 relational,partnership research,2,97,0.0206,0.0073,2.82,False
 relational,inter-organizational network,2,97,0.0206,0.0073,2.82,False
 relational,librarian,2,97,0.0206,0.0073,2.82,False
@@ -230,53 +230,53 @@ relational,social care,2,97,0.0206,0.0073,2.82,False
 relational,higher education policy,2,97,0.0206,0.0073,2.82,False
 relational,research–policy engagement,2,97,0.0206,0.0073,2.82,False
 relational,infrastructure,2,97,0.0206,0.0073,2.82,False
-relational,accountability for reasonableness,1,97,0.0103,0.0036,2.82,False
-relational,tanzania,1,97,0.0103,0.0036,2.82,False
 relational,action research,1,97,0.0103,0.0036,2.82,False
+relational,tanzania,1,97,0.0103,0.0036,2.82,False
+relational,accountability for reasonableness,1,97,0.0103,0.0036,2.82,False
 relational,identity management,1,97,0.0103,0.0036,2.82,False
+relational,use of research,1,97,0.0103,0.0036,2.82,False
 relational,funder,1,97,0.0103,0.0036,2.82,False
 relational,boundary spanning,1,97,0.0103,0.0036,2.82,False
-relational,use of research,1,97,0.0103,0.0036,2.82,False
 relational,boundary object,1,97,0.0103,0.0036,2.82,False
 relational,capacity-building,1,97,0.0103,0.0036,2.82,False
 relational,contributions analysi,1,97,0.0103,0.0036,2.82,False
-relational,underserved community,1,97,0.0103,0.0036,2.82,False
 relational,research infrastructure,1,97,0.0103,0.0036,2.82,False
 relational,health inequality,1,97,0.0103,0.0036,2.82,False
-relational,strategic contradiction,1,97,0.0103,0.0036,2.82,False
-relational,university-community partnership,1,97,0.0103,0.0036,2.82,False
+relational,underserved community,1,97,0.0103,0.0036,2.82,False
 relational,paradoxical thinking,1,97,0.0103,0.0036,2.82,False
-relational,health promotion,1,97,0.0103,0.0036,2.82,False
+relational,university-community partnership,1,97,0.0103,0.0036,2.82,False
+relational,strategic contradiction,1,97,0.0103,0.0036,2.82,False
 relational,physical activity,1,97,0.0103,0.0036,2.82,False
+relational,health promotion,1,97,0.0103,0.0036,2.82,False
 relational,evidence-based education,1,97,0.0103,0.0036,2.82,False
-relational,difference-within-similarity method,1,97,0.0103,0.0036,2.82,False
 relational,cultural–historical activity theory,1,97,0.0103,0.0036,2.82,False
 relational,medical education,1,97,0.0103,0.0036,2.82,False
 relational,dialogic theory,1,97,0.0103,0.0036,2.82,False
 relational,transformative agency,1,97,0.0103,0.0036,2.82,False
 relational,research-use,1,97,0.0103,0.0036,2.82,False
+relational,difference-within-similarity method,1,97,0.0103,0.0036,2.82,False
 relational,evidence-based healthcare,1,97,0.0103,0.0036,2.82,False
 relational,marine environmental governance,1,97,0.0103,0.0036,2.82,False
-relational,research ethic,1,97,0.0103,0.0036,2.82,False
 relational,elite research,1,97,0.0103,0.0036,2.82,False
+relational,research ethic,1,97,0.0103,0.0036,2.82,False
 relational,qualitative interview,1,97,0.0103,0.0036,2.82,False
-relational,knowledge management structure,1,97,0.0103,0.0036,2.82,False
-relational,emergency service,1,97,0.0103,0.0036,2.82,False
 relational,organisational learning,1,97,0.0103,0.0036,2.82,False
 relational,fire and rescue service,1,97,0.0103,0.0036,2.82,False
-relational,inequality,1,97,0.0103,0.0036,2.82,False
+relational,emergency service,1,97,0.0103,0.0036,2.82,False
+relational,knowledge management structure,1,97,0.0103,0.0036,2.82,False
 relational,ncd,1,97,0.0103,0.0036,2.82,False
-relational,case study,1,97,0.0103,0.0036,2.82,False
+relational,inequality,1,97,0.0103,0.0036,2.82,False
 relational,policy actor,1,97,0.0103,0.0036,2.82,False
-relational,local health policy,1,97,0.0103,0.0036,2.82,False
 relational,the netherland,1,97,0.0103,0.0036,2.82,False
+relational,case study,1,97,0.0103,0.0036,2.82,False
+relational,local health policy,1,97,0.0103,0.0036,2.82,False
 relational,social network analysi,1,97,0.0103,0.0036,2.82,False
 relational,information flow,1,97,0.0103,0.0036,2.82,False
-relational,applied research,1,97,0.0103,0.0036,2.82,False
-relational,basic research,1,97,0.0103,0.0036,2.82,False
 relational,public value of science,1,97,0.0103,0.0036,2.82,False
-relational,usable science,1,97,0.0103,0.0036,2.82,False
+relational,basic research,1,97,0.0103,0.0036,2.82,False
 relational,science policy,1,97,0.0103,0.0036,2.82,False
+relational,applied research,1,97,0.0103,0.0036,2.82,False
+relational,usable science,1,97,0.0103,0.0036,2.82,False
 relational,organisation,1,97,0.0103,0.0036,2.82,False
 relational,boundary,1,97,0.0103,0.0036,2.82,False
 relational,science,1,97,0.0103,0.0036,2.82,False
@@ -286,42 +286,42 @@ relational,educational technology,1,97,0.0103,0.0036,2.82,False
 relational,paradoxe,1,97,0.0103,0.0036,2.82,False
 relational,implementation of evaluation,1,97,0.0103,0.0036,2.82,False
 relational,research coproduction,1,97,0.0103,0.0036,2.82,False
-relational,youth health,1,97,0.0103,0.0036,2.82,False
-relational,knowledge development and exchange,1,97,0.0103,0.0036,2.82,False
 relational,evidence to action,1,97,0.0103,0.0036,2.82,False
 relational,evidence-informed public health,1,97,0.0103,0.0036,2.82,False
+relational,youth health,1,97,0.0103,0.0036,2.82,False
 relational,local surveillance,1,97,0.0103,0.0036,2.82,False
-relational,health policy and systems research,1,97,0.0103,0.0036,2.82,False
-relational,research co-production,1,97,0.0103,0.0036,2.82,False
-relational,low- and middle-income country,1,97,0.0103,0.0036,2.82,False
+relational,knowledge development and exchange,1,97,0.0103,0.0036,2.82,False
 relational,evaluation framework,1,97,0.0103,0.0036,2.82,False
+relational,health policy and systems research,1,97,0.0103,0.0036,2.82,False
 relational,evidence-to-action,1,97,0.0103,0.0036,2.82,False
+relational,low- and middle-income country,1,97,0.0103,0.0036,2.82,False
+relational,research co-production,1,97,0.0103,0.0036,2.82,False
 relational,realist,1,97,0.0103,0.0036,2.82,False
-relational,adaptive comanagement,1,97,0.0103,0.0036,2.82,False
 relational,evidence-based conservation,1,97,0.0103,0.0036,2.82,False
-relational,environmental management,1,97,0.0103,0.0036,2.82,False
+relational,adaptive comanagement,1,97,0.0103,0.0036,2.82,False
 relational,social learning,1,97,0.0103,0.0036,2.82,False
-relational,research/policy/practice relationship,1,97,0.0103,0.0036,2.82,False
+relational,environmental management,1,97,0.0103,0.0036,2.82,False
 relational,'two communities',1,97,0.0103,0.0036,2.82,False
-relational,consumer self-management,1,97,0.0103,0.0036,2.82,False
+relational,research/policy/practice relationship,1,97,0.0103,0.0036,2.82,False
 relational,community impact,1,97,0.0103,0.0036,2.82,False
 relational,inter-organizational collaboration,1,97,0.0103,0.0036,2.82,False
+relational,consumer self-management,1,97,0.0103,0.0036,2.82,False
+relational,policy transfer,1,97,0.0103,0.0036,2.82,False
 relational,comparative education policy,1,97,0.0103,0.0036,2.82,False
 relational,intergovernmental organisation,1,97,0.0103,0.0036,2.82,False
 relational,global governance,1,97,0.0103,0.0036,2.82,False
-relational,policy transfer,1,97,0.0103,0.0036,2.82,False
-relational,information scientist,1,97,0.0103,0.0036,2.82,False
+relational,information science,1,97,0.0103,0.0036,2.82,False
 relational,library,1,97,0.0103,0.0036,2.82,False
 relational,value,1,97,0.0103,0.0036,2.82,False
-relational,information science,1,97,0.0103,0.0036,2.82,False
+relational,information scientist,1,97,0.0103,0.0036,2.82,False
 relational,social justice,1,97,0.0103,0.0036,2.82,False
+relational,partnership working,1,97,0.0103,0.0036,2.82,False
 relational,multi-disciplinary teamwork,1,97,0.0103,0.0036,2.82,False
 relational,health and social care,1,97,0.0103,0.0036,2.82,False
-relational,partnership working,1,97,0.0103,0.0036,2.82,False
 relational,self-care,1,97,0.0103,0.0036,2.82,False
-relational,applied healthcare research,1,97,0.0103,0.0036,2.82,False
-relational,product,1,97,0.0103,0.0036,2.82,False
 relational,toolkit,1,97,0.0103,0.0036,2.82,False
+relational,product,1,97,0.0103,0.0036,2.82,False
+relational,applied healthcare research,1,97,0.0103,0.0036,2.82,False
 relational,mental health,1,97,0.0103,0.0036,2.82,False
 relational,research informed practice,1,97,0.0103,0.0036,2.82,False
 relational,homelessness systems australia young people families older people,1,97,0.0103,0.0036,2.82,False
@@ -333,149 +333,149 @@ relational,national guideline,1,97,0.0103,0.0036,2.82,False
 relational,theory-of-change,1,97,0.0103,0.0036,2.82,False
 relational,eipm,1,97,0.0103,0.0036,2.82,False
 relational,evidence in policy,1,97,0.0103,0.0036,2.82,False
+relational,individual and social factor,1,97,0.0103,0.0036,2.82,False
+relational,policy context,1,97,0.0103,0.0036,2.82,False
+relational,barriers and facilitator,1,97,0.0103,0.0036,2.82,False
 relational,policy development process,1,97,0.0103,0.0036,2.82,False
 relational,structural collaboration between researchers and policy maker,1,97,0.0103,0.0036,2.82,False
-relational,individual and social factor,1,97,0.0103,0.0036,2.82,False
-relational,barriers and facilitator,1,97,0.0103,0.0036,2.82,False
 relational,semi-structured interview,1,97,0.0103,0.0036,2.82,False
-relational,policy context,1,97,0.0103,0.0036,2.82,False
 relational,pharmacy management,1,97,0.0103,0.0036,2.82,False
-relational,systems logic,1,97,0.0103,0.0036,2.82,False
-relational,value co-creation,1,97,0.0103,0.0036,2.82,False
 relational,service logic,1,97,0.0103,0.0036,2.82,False
-relational,systems mapping,1,97,0.0103,0.0036,2.82,False
-relational,urban system,1,97,0.0103,0.0036,2.82,False
+relational,value co-creation,1,97,0.0103,0.0036,2.82,False
+relational,systems logic,1,97,0.0103,0.0036,2.82,False
 relational,participatory method,1,97,0.0103,0.0036,2.82,False
 relational,citizen participation,1,97,0.0103,0.0036,2.82,False
+relational,urban system,1,97,0.0103,0.0036,2.82,False
+relational,systems mapping,1,97,0.0103,0.0036,2.82,False
 relational,community health partnership,1,97,0.0103,0.0036,2.82,False
-relational,health care policy,1,97,0.0103,0.0036,2.82,False
-relational,community health research,1,97,0.0103,0.0036,2.82,False
-relational,southeastern united state,1,97,0.0103,0.0036,2.82,False
 relational,process issue,1,97,0.0103,0.0036,2.82,False
+relational,community health research,1,97,0.0103,0.0036,2.82,False
 relational,transtheoretical model,1,97,0.0103,0.0036,2.82,False
+relational,southeastern united state,1,97,0.0103,0.0036,2.82,False
+relational,health care policy,1,97,0.0103,0.0036,2.82,False
 relational,joined-up governance,1,97,0.0103,0.0036,2.82,False
-relational,joined-up government,1,97,0.0103,0.0036,2.82,False
 relational,adaptive management,1,97,0.0103,0.0036,2.82,False
+relational,joined-up government,1,97,0.0103,0.0036,2.82,False
 relational,output-orientated policy engagement,1,97,0.0103,0.0036,2.82,False
 relational,global alliance,1,97,0.0103,0.0036,2.82,False
 relational,human resources for health,1,97,0.0103,0.0036,2.82,False
-relational,academic identify,1,97,0.0103,0.0036,2.82,False
 relational,return on investment,1,97,0.0103,0.0036,2.82,False
+relational,academic identify,1,97,0.0103,0.0036,2.82,False
 relational,smoking cessation,1,97,0.0103,0.0036,2.82,False
-relational,pandemic,1,97,0.0103,0.0036,2.82,False
 relational,covid-19,1,97,0.0103,0.0036,2.82,False
-relational,day reconstruction method,1,97,0.0103,0.0036,2.82,False
+relational,pandemic,1,97,0.0103,0.0036,2.82,False
 relational,collective action,1,97,0.0103,0.0036,2.82,False
+relational,day reconstruction method,1,97,0.0103,0.0036,2.82,False
 relational,cont,1,97,0.0103,0.0036,2.82,False
 relational,assessment,1,97,0.0103,0.0036,2.82,False
 relational,independent research,1,97,0.0103,0.0036,2.82,False
 relational,higher education research,1,97,0.0103,0.0036,2.82,False
-relational,organisational leadership,1,97,0.0103,0.0036,2.82,False
 relational,knowledge brokering organisation,1,97,0.0103,0.0036,2.82,False
+relational,organisational leadership,1,97,0.0103,0.0036,2.82,False
+relational,international organisation,1,97,0.0103,0.0036,2.82,False
 relational,policy learning,1,97,0.0103,0.0036,2.82,False
 relational,peer learning,1,97,0.0103,0.0036,2.82,False
-relational,international organisation,1,97,0.0103,0.0036,2.82,False
-relational,cultural historical activity theory,1,97,0.0103,0.0036,2.82,False
-relational,discourses of knowledge,1,97,0.0103,0.0036,2.82,False
 relational,health visitor,1,97,0.0103,0.0036,2.82,False
 relational,transformation,1,97,0.0103,0.0036,2.82,False
+relational,discourses of knowledge,1,97,0.0103,0.0036,2.82,False
+relational,cultural historical activity theory,1,97,0.0103,0.0036,2.82,False
 relational,decision support,1,97,0.0103,0.0036,2.82,False
+relational,participatory dynamic simulation modelling,1,97,0.0103,0.0036,2.82,False
 relational,diabetes in pregnancy,1,97,0.0103,0.0036,2.82,False
 relational,alcohol,1,97,0.0103,0.0036,2.82,False
-relational,participatory dynamic simulation modelling,1,97,0.0103,0.0036,2.82,False
-relational,law,1,97,0.0103,0.0036,2.82,False
 relational,decision science,1,97,0.0103,0.0036,2.82,False
-relational,ethic,1,97,0.0103,0.0036,2.82,False
+relational,law,1,97,0.0103,0.0036,2.82,False
 relational,resource allocation,1,97,0.0103,0.0036,2.82,False
+relational,ethic,1,97,0.0103,0.0036,2.82,False
 relational,core capacity,1,97,0.0103,0.0036,2.82,False
 relational,stakeholder mapping,1,97,0.0103,0.0036,2.82,False
 relational,power,1,97,0.0103,0.0036,2.82,False
 relational,brokerage,1,97,0.0103,0.0036,2.82,False
 relational,sea,1,97,0.0103,0.0036,2.82,False
-relational,communication,1,97,0.0103,0.0036,2.82,False
 relational,advocacy,1,97,0.0103,0.0036,2.82,False
-relational,intermediary organisation,1,97,0.0103,0.0036,2.82,False
+relational,communication,1,97,0.0103,0.0036,2.82,False
 relational,coalition,1,97,0.0103,0.0036,2.82,False
+relational,intermediary organisation,1,97,0.0103,0.0036,2.82,False
 relational,practice,1,97,0.0103,0.0036,2.82,False
 relational,societal impact,1,97,0.0103,0.0036,2.82,False
 relational,framework modification,1,97,0.0103,0.0036,2.82,False
 relational,consensu,1,97,0.0103,0.0036,2.82,False
+relational,sdg 16,1,97,0.0103,0.0036,2.82,False
 relational,higher education,1,97,0.0103,0.0036,2.82,False
 relational,strong institution,1,97,0.0103,0.0036,2.82,False
-relational,sdg 16,1,97,0.0103,0.0036,2.82,False
 relational,evidence standard,1,97,0.0103,0.0036,2.82,False
-relational,home fortification,1,97,0.0103,0.0036,2.82,False
 relational,concurrent evaluation,1,97,0.0103,0.0036,2.82,False
 relational,bangladesh,1,97,0.0103,0.0036,2.82,False
-relational,evidence-based decision,1,97,0.0103,0.0036,2.82,False
-relational,trust,1,97,0.0103,0.0036,2.82,False
+relational,home fortification,1,97,0.0103,0.0036,2.82,False
 relational,science–policy interface,1,97,0.0103,0.0036,2.82,False
+relational,trust,1,97,0.0103,0.0036,2.82,False
 relational,city,1,97,0.0103,0.0036,2.82,False
+relational,evidence-based decision,1,97,0.0103,0.0036,2.82,False
+relational,carer-related research and evidence,1,97,0.0103,0.0036,2.82,False
 relational,knowledge exchange network,1,97,0.0103,0.0036,2.82,False
 relational,family carer,1,97,0.0103,0.0036,2.82,False
-relational,carer-related research and evidence,1,97,0.0103,0.0036,2.82,False
-relational,interest group,1,97,0.0103,0.0036,2.82,False
-relational,policy advice,1,97,0.0103,0.0036,2.82,False
 relational,hierarchy of evidence,1,97,0.0103,0.0036,2.82,False
+relational,policy advice,1,97,0.0103,0.0036,2.82,False
+relational,interest group,1,97,0.0103,0.0036,2.82,False
 relational,ireland,1,97,0.0103,0.0036,2.82,False
 relational,investment decision,1,97,0.0103,0.0036,2.82,False
 relational,systems of system,1,97,0.0103,0.0036,2.82,False
-relational,longitudinal method,1,97,0.0103,0.0036,2.82,False
-relational,relationship thinking,1,97,0.0103,0.0036,2.82,False
-relational,co-creation of idea,1,97,0.0103,0.0036,2.82,False
 relational,lexicographic analysi,1,97,0.0103,0.0036,2.82,False
+relational,co-creation of idea,1,97,0.0103,0.0036,2.82,False
 relational,relationship change,1,97,0.0103,0.0036,2.82,False
-relational,agriculture,1,97,0.0103,0.0036,2.82,False
+relational,relationship thinking,1,97,0.0103,0.0036,2.82,False
+relational,longitudinal method,1,97,0.0103,0.0036,2.82,False
 relational,knowledge system,1,97,0.0103,0.0036,2.82,False
+relational,agriculture,1,97,0.0103,0.0036,2.82,False
 relational,health research system,1,97,0.0103,0.0036,2.82,False
 relational,evaluation capacity,1,97,0.0103,0.0036,2.82,False
-relational,evidence-informed management,1,97,0.0103,0.0036,2.82,False
 relational,co-design,1,97,0.0103,0.0036,2.82,False
 relational,knowledge co-production,1,97,0.0103,0.0036,2.82,False
+relational,evidence-informed management,1,97,0.0103,0.0036,2.82,False
 relational,health decision,1,97,0.0103,0.0036,2.82,False
 relational,youth mental health,1,97,0.0103,0.0036,2.82,False
 relational,participatory action research,1,97,0.0103,0.0036,2.82,False
+relational,institutional barrier,1,97,0.0103,0.0036,2.82,False
 relational,institutional innovation,1,97,0.0103,0.0036,2.82,False
 relational,research need,1,97,0.0103,0.0036,2.82,False
-relational,institutional barrier,1,97,0.0103,0.0036,2.82,False
 relational,enabling environment,1,97,0.0103,0.0036,2.82,False
 relational,research method,1,97,0.0103,0.0036,2.82,False
-relational,knowledge sharing,1,97,0.0103,0.0036,2.82,False
-relational,health care organisation,1,97,0.0103,0.0036,2.82,False
 relational,knowledge application,1,97,0.0103,0.0036,2.82,False
+relational,health care organisation,1,97,0.0103,0.0036,2.82,False
+relational,knowledge sharing,1,97,0.0103,0.0036,2.82,False
 relational,coproduction,1,97,0.0103,0.0036,2.82,False
-relational,triple helix system,1,97,0.0103,0.0036,2.82,False
-relational,innovation system,1,97,0.0103,0.0036,2.82,False
 relational,drug discovery,1,97,0.0103,0.0036,2.82,False
 relational,university–industry–government interaction,1,97,0.0103,0.0036,2.82,False
 relational,drug development,1,97,0.0103,0.0036,2.82,False
-relational,active travel,1,97,0.0103,0.0036,2.82,False
+relational,triple helix system,1,97,0.0103,0.0036,2.82,False
+relational,innovation system,1,97,0.0103,0.0036,2.82,False
 relational,participatory design,1,97,0.0103,0.0036,2.82,False
+relational,active travel,1,97,0.0103,0.0036,2.82,False
 relational,relational expertise,1,97,0.0103,0.0036,2.82,False
 relational,relational agency,1,97,0.0103,0.0036,2.82,False
-relational,land management,1,97,0.0103,0.0036,2.82,False
 relational,transdisciplinarity,1,97,0.0103,0.0036,2.82,False
 relational,accompanying research,1,97,0.0103,0.0036,2.82,False
+relational,land management,1,97,0.0103,0.0036,2.82,False
+relational,seci model,1,97,0.0103,0.0036,2.82,False
 relational,theory building,1,97,0.0103,0.0036,2.82,False
-relational,shared value,1,97,0.0103,0.0036,2.82,False
 relational,science-practice interface,1,97,0.0103,0.0036,2.82,False
 relational,tacit-explicit knowledge conversion,1,97,0.0103,0.0036,2.82,False
-relational,seci model,1,97,0.0103,0.0036,2.82,False
-relational,relational intervention,1,97,0.0103,0.0036,2.82,False
+relational,shared value,1,97,0.0103,0.0036,2.82,False
 relational,mixed methods evaluation,1,97,0.0103,0.0036,2.82,False
+relational,relational intervention,1,97,0.0103,0.0036,2.82,False
+relational,policy engagement,1,97,0.0103,0.0036,2.82,False
 relational,universities civic mission,1,97,0.0103,0.0036,2.82,False
 relational,research excellence framework,1,97,0.0103,0.0036,2.82,False
-relational,policy engagement,1,97,0.0103,0.0036,2.82,False
-relational,co-producing knowledge,1,97,0.0103,0.0036,2.82,False
-relational,fluid enquiry,1,97,0.0103,0.0036,2.82,False
 relational,qualitative longitudinal research,1,97,0.0103,0.0036,2.82,False
 relational,complex causality,1,97,0.0103,0.0036,2.82,False
+relational,fluid enquiry,1,97,0.0103,0.0036,2.82,False
+relational,co-producing knowledge,1,97,0.0103,0.0036,2.82,False
 relational,ql impact research,1,97,0.0103,0.0036,2.82,False
 relational,academic collaborative centre,1,97,0.0103,0.0036,2.82,False
 relational,knowledge co-creation,1,97,0.0103,0.0036,2.82,False
 relational,research-practice gap,1,97,0.0103,0.0036,2.82,False
-relational,multi-disciplinary,1,97,0.0103,0.0036,2.82,False
 relational,hydrology,1,97,0.0103,0.0036,2.82,False
+relational,multi-disciplinary,1,97,0.0103,0.0036,2.82,False
 relational,knowledge exchange,11,97,0.1134,0.0438,2.59,True
 relational,collaboration,4,97,0.0412,0.0182,2.26,True
 relational,science-policy interface,3,97,0.0309,0.0146,2.12,True
@@ -503,8 +503,8 @@ relational,knowledge brokering,3,97,0.0309,0.0219,1.41,True
 relational,integrated knowledge translation,2,97,0.0206,0.0146,1.41,False
 relational,stakeholder engagement,2,97,0.0206,0.0146,1.41,False
 relational,collaborative research,1,97,0.0103,0.0073,1.41,False
-relational,intermediary,1,97,0.0103,0.0073,1.41,False
 relational,university,1,97,0.0103,0.0073,1.41,False
+relational,intermediary,1,97,0.0103,0.0073,1.41,False
 relational,engaged scholarship,1,97,0.0103,0.0073,1.41,False
 relational,evidence-informed policy making,1,97,0.0103,0.0073,1.41,False
 relational,professional learning,1,97,0.0103,0.0073,1.41,False
@@ -519,15 +519,15 @@ relational,methodology,1,97,0.0103,0.0073,1.41,False
 relational,chronic disease,1,97,0.0103,0.0073,1.41,False
 relational,childhood obesity,1,97,0.0103,0.0073,1.41,False
 relational,economic,1,97,0.0103,0.0073,1.41,False
-relational,research evaluation,1,97,0.0103,0.0073,1.41,False
 relational,impact assessment,1,97,0.0103,0.0073,1.41,False
+relational,research evaluation,1,97,0.0103,0.0073,1.41,False
 relational,mixed method,1,97,0.0103,0.0073,1.41,False
 relational,policy analysi,1,97,0.0103,0.0073,1.41,False
 relational,africa,1,97,0.0103,0.0073,1.41,False
 relational,adaptation,1,97,0.0103,0.0073,1.41,False
 relational,evidence-informed policy-making,1,97,0.0103,0.0073,1.41,False
-relational,causal loop diagram,1,97,0.0103,0.0073,1.41,False
 relational,research capacity,1,97,0.0103,0.0073,1.41,False
+relational,causal loop diagram,1,97,0.0103,0.0073,1.41,False
 relational,biodiversity conservation,1,97,0.0103,0.0073,1.41,False
 relational,skill,1,97,0.0103,0.0073,1.41,False
 relational,intellectual disability,1,97,0.0103,0.0073,1.41,False
@@ -553,8 +553,8 @@ relational,scotland,1,97,0.0103,0.0109,0.94,False
 relational,public health policy,1,97,0.0103,0.0109,0.94,False
 relational,knowledge to action,1,97,0.0103,0.0109,0.94,False
 relational,participatory research,1,97,0.0103,0.0109,0.94,False
-relational,children,1,97,0.0103,0.0109,0.94,False
 relational,social work,1,97,0.0103,0.0109,0.94,False
+relational,children,1,97,0.0103,0.0109,0.94,False
 relational,evidence-informed decision making,1,97,0.0103,0.0109,0.94,False
 relational,evidence-based policymaking,1,97,0.0103,0.0109,0.94,False
 relational,knowledge mobilisation,8,97,0.0825,0.0912,0.9,True
@@ -562,8 +562,8 @@ relational,evidence-based policy,5,97,0.0515,0.0584,0.88,True
 relational,knowledge translation,7,97,0.0722,0.0839,0.86,True
 relational,evidence-based practice,2,97,0.0206,0.0292,0.71,False
 relational,research utilisation,1,97,0.0103,0.0146,0.71,False
-relational,policy-making,1,97,0.0103,0.0146,0.71,False
 relational,model,1,97,0.0103,0.0146,0.71,False
+relational,policy-making,1,97,0.0103,0.0146,0.71,False
 relational,policymaking,1,97,0.0103,0.0146,0.71,False
 relational,integrated care,1,97,0.0103,0.0146,0.71,False
 relational,complex adaptive system,1,97,0.0103,0.0146,0.71,False
@@ -584,173 +584,173 @@ systemic,complex system,2,61,0.0328,0.0073,4.49,False
 systemic,complex intervention,2,61,0.0328,0.0073,4.49,False
 systemic,global health,2,61,0.0328,0.0073,4.49,False
 systemic,capacity development,1,61,0.0164,0.0036,4.49,False
-systemic,futures thinking,1,61,0.0164,0.0036,4.49,False
-systemic,community-based conservation,1,61,0.0164,0.0036,4.49,False
+systemic,scenario method,1,61,0.0164,0.0036,4.49,False
 systemic,mexico,1,61,0.0164,0.0036,4.49,False
 systemic,argentina,1,61,0.0164,0.0036,4.49,False
-systemic,scenario method,1,61,0.0164,0.0036,4.49,False
 systemic,colombia,1,61,0.0164,0.0036,4.49,False
+systemic,futures thinking,1,61,0.0164,0.0036,4.49,False
+systemic,community-based conservation,1,61,0.0164,0.0036,4.49,False
 systemic,theory,1,61,0.0164,0.0036,4.49,False
-systemic,school leadership,1,61,0.0164,0.0036,4.49,False
-systemic,labour issue,1,61,0.0164,0.0036,4.49,False
 systemic,changing student demographic,1,61,0.0164,0.0036,4.49,False
-systemic,instructional leadership,1,61,0.0164,0.0036,4.49,False
-systemic,moderating factor,1,61,0.0164,0.0036,4.49,False
+systemic,labour issue,1,61,0.0164,0.0036,4.49,False
 systemic,principals’ work,1,61,0.0164,0.0036,4.49,False
-systemic,system-level,1,61,0.0164,0.0036,4.49,False
-systemic,perspective plurality,1,61,0.0164,0.0036,4.49,False
+systemic,moderating factor,1,61,0.0164,0.0036,4.49,False
+systemic,instructional leadership,1,61,0.0164,0.0036,4.49,False
+systemic,school leadership,1,61,0.0164,0.0036,4.49,False
 systemic,multidimensional,1,61,0.0164,0.0036,4.49,False
+systemic,perspective plurality,1,61,0.0164,0.0036,4.49,False
+systemic,system-level,1,61,0.0164,0.0036,4.49,False
 systemic,bayesian network model,1,61,0.0164,0.0036,4.49,False
 systemic,whale watching,1,61,0.0164,0.0036,4.49,False
-systemic,person-centred care,1,61,0.0164,0.0036,4.49,False
-systemic,continuity of care,1,61,0.0164,0.0036,4.49,False
-systemic,self-organization,1,61,0.0164,0.0036,4.49,False
-systemic,adaptive organization,1,61,0.0164,0.0036,4.49,False
-systemic,coordination,1,61,0.0164,0.0036,4.49,False
 systemic,complex adaptive systems thinking,1,61,0.0164,0.0036,4.49,False
+systemic,coordination,1,61,0.0164,0.0036,4.49,False
+systemic,adaptive organization,1,61,0.0164,0.0036,4.49,False
 systemic,collaborative mindset,1,61,0.0164,0.0036,4.49,False
+systemic,self-organization,1,61,0.0164,0.0036,4.49,False
+systemic,continuity of care,1,61,0.0164,0.0036,4.49,False
+systemic,person-centred care,1,61,0.0164,0.0036,4.49,False
 systemic,health promoting school,1,61,0.0164,0.0036,4.49,False
-systemic,political economy,1,61,0.0164,0.0036,4.49,False
 systemic,neoclassicism,1,61,0.0164,0.0036,4.49,False
 systemic,method,1,61,0.0164,0.0036,4.49,False
+systemic,political economy,1,61,0.0164,0.0036,4.49,False
 systemic,transit-induced gentrification,1,61,0.0164,0.0036,4.49,False
 systemic,planning theory,1,61,0.0164,0.0036,4.49,False
 systemic,school food,1,61,0.0164,0.0036,4.49,False
 systemic,scratch cooking,1,61,0.0164,0.0036,4.49,False
 systemic,ebp,1,61,0.0164,0.0036,4.49,False
 systemic,urban policy,1,61,0.0164,0.0036,4.49,False
-systemic,evidence based policy,1,61,0.0164,0.0036,4.49,False
 systemic,urban development,1,61,0.0164,0.0036,4.49,False
-systemic,value engineering,1,61,0.0164,0.0036,4.49,False
+systemic,evidence based policy,1,61,0.0164,0.0036,4.49,False
 systemic,ergonomic,1,61,0.0164,0.0036,4.49,False
+systemic,value engineering,1,61,0.0164,0.0036,4.49,False
 systemic,human factor,1,61,0.0164,0.0036,4.49,False
+systemic,triple bottom line sustainability accounting,1,61,0.0164,0.0036,4.49,False
 systemic,life cycle sustainability assessment,1,61,0.0164,0.0036,4.49,False
 systemic,system dynamic,1,61,0.0164,0.0036,4.49,False
 systemic,multi-region input-output analysi,1,61,0.0164,0.0036,4.49,False
-systemic,triple bottom line sustainability accounting,1,61,0.0164,0.0036,4.49,False
-systemic,regional,1,61,0.0164,0.0036,4.49,False
 systemic,community of practice,1,61,0.0164,0.0036,4.49,False
+systemic,regional,1,61,0.0164,0.0036,4.49,False
 systemic,lean improvement,1,61,0.0164,0.0036,4.49,False
-systemic,lung cancer,1,61,0.0164,0.0036,4.49,False
 systemic,theory of constraint,1,61,0.0164,0.0036,4.49,False
+systemic,lung cancer,1,61,0.0164,0.0036,4.49,False
 systemic,information sharing,1,61,0.0164,0.0036,4.49,False
 systemic,research planning,1,61,0.0164,0.0036,4.49,False
-systemic,complex project,1,61,0.0164,0.0036,4.49,False
 systemic,adolescent,1,61,0.0164,0.0036,4.49,False
+systemic,complex project,1,61,0.0164,0.0036,4.49,False
 systemic,knowledgemanagement process,1,61,0.0164,0.0036,4.49,False
 systemic,learning process,1,61,0.0164,0.0036,4.49,False
 systemic,sustainable development goals (sdg),1,61,0.0164,0.0036,4.49,False
+systemic,methodological pluralism,1,61,0.0164,0.0036,4.49,False
+systemic,dialogue and world building,1,61,0.0164,0.0036,4.49,False
 systemic,holding in transition,1,61,0.0164,0.0036,4.49,False
 systemic,reflexive futuring,1,61,0.0164,0.0036,4.49,False
-systemic,methodological pluralism,1,61,0.0164,0.0036,4.49,False
 systemic,second order cybernetic,1,61,0.0164,0.0036,4.49,False
 systemic,systemic intervention,1,61,0.0164,0.0036,4.49,False
-systemic,dialogue and world building,1,61,0.0164,0.0036,4.49,False
 systemic,healthcare improvement,1,61,0.0164,0.0036,4.49,False
 systemic,healthcare service,1,61,0.0164,0.0036,4.49,False
 systemic,policy implementation,1,61,0.0164,0.0036,4.49,False
-systemic,systems approache,1,61,0.0164,0.0036,4.49,False
 systemic,teaching assistant,1,61,0.0164,0.0036,4.49,False
+systemic,systems approache,1,61,0.0164,0.0036,4.49,False
 systemic,research brokerage,1,61,0.0164,0.0036,4.49,False
-systemic,theories of evaluation,1,61,0.0164,0.0036,4.49,False
 systemic,theories of program,1,61,0.0164,0.0036,4.49,False
-systemic,pragmatic synthesi,1,61,0.0164,0.0036,4.49,False
-systemic,reductionism,1,61,0.0164,0.0036,4.49,False
 systemic,evaluation practice,1,61,0.0164,0.0036,4.49,False
+systemic,theories of evaluation,1,61,0.0164,0.0036,4.49,False
+systemic,reductionism,1,61,0.0164,0.0036,4.49,False
+systemic,pragmatic synthesi,1,61,0.0164,0.0036,4.49,False
 systemic,quality improvement,1,61,0.0164,0.0036,4.49,False
 systemic,evidence translation,1,61,0.0164,0.0036,4.49,False
+systemic,win–win scenario,1,61,0.0164,0.0036,4.49,False
 systemic,public–private partnership,1,61,0.0164,0.0036,4.49,False
 systemic,conceptualization,1,61,0.0164,0.0036,4.49,False
-systemic,win–win scenario,1,61,0.0164,0.0036,4.49,False
-systemic,translation,1,61,0.0164,0.0036,4.49,False
 systemic,use,1,61,0.0164,0.0036,4.49,False
+systemic,translation,1,61,0.0164,0.0036,4.49,False
 systemic,control system,1,61,0.0164,0.0036,4.49,False
-systemic,problem solving and decision making,1,61,0.0164,0.0036,4.49,False
-systemic,system archetype,1,61,0.0164,0.0036,4.49,False
 systemic,managers’ intelligence,1,61,0.0164,0.0036,4.49,False
 systemic,laws of systems thinking,1,61,0.0164,0.0036,4.49,False
+systemic,problem solving and decision making,1,61,0.0164,0.0036,4.49,False
+systemic,system archetype,1,61,0.0164,0.0036,4.49,False
 systemic,institutional complexity,1,61,0.0164,0.0036,4.49,False
 systemic,policy capacity,1,61,0.0164,0.0036,4.49,False
 systemic,smart city,1,61,0.0164,0.0036,4.49,False
+systemic,research-practice partnership,1,61,0.0164,0.0036,4.49,False
 systemic,community engaged research,1,61,0.0164,0.0036,4.49,False
 systemic,philanthropy,1,61,0.0164,0.0036,4.49,False
-systemic,research-practice partnership,1,61,0.0164,0.0036,4.49,False
-systemic,mitigation,1,61,0.0164,0.0036,4.49,False
 systemic,preparedness,1,61,0.0164,0.0036,4.49,False
-systemic,construction,1,61,0.0164,0.0036,4.49,False
+systemic,mitigation,1,61,0.0164,0.0036,4.49,False
 systemic,adaptive capacity,1,61,0.0164,0.0036,4.49,False
-systemic,climate governance,1,61,0.0164,0.0036,4.49,False
-systemic,equity,1,61,0.0164,0.0036,4.49,False
+systemic,construction,1,61,0.0164,0.0036,4.49,False
 systemic,science-based target,1,61,0.0164,0.0036,4.49,False
 systemic,distributive justice,1,61,0.0164,0.0036,4.49,False
+systemic,climate governance,1,61,0.0164,0.0036,4.49,False
+systemic,equity,1,61,0.0164,0.0036,4.49,False
 systemic,politics of education,1,61,0.0164,0.0036,4.49,False
 systemic,group cognition,1,61,0.0164,0.0036,4.49,False
-systemic,change management,1,61,0.0164,0.0036,4.49,False
 systemic,organizational culture,1,61,0.0164,0.0036,4.49,False
-systemic,public understanding of science,1,61,0.0164,0.0036,4.49,False
+systemic,change management,1,61,0.0164,0.0036,4.49,False
 systemic,climate change mitigation,1,61,0.0164,0.0036,4.49,False
-systemic,iran,1,61,0.0164,0.0036,4.49,False
+systemic,public understanding of science,1,61,0.0164,0.0036,4.49,False
 systemic,challenge,1,61,0.0164,0.0036,4.49,False
+systemic,iran,1,61,0.0164,0.0036,4.49,False
 systemic,pathology,1,61,0.0164,0.0036,4.49,False
 systemic,health and health equity,1,61,0.0164,0.0036,4.49,False
 systemic,system,1,61,0.0164,0.0036,4.49,False
 systemic,climate change action,1,61,0.0164,0.0036,4.49,False
 systemic,decentralisation,1,61,0.0164,0.0036,4.49,False
-systemic,global health governance,1,61,0.0164,0.0036,4.49,False
 systemic,health equity,1,61,0.0164,0.0036,4.49,False
+systemic,global health governance,1,61,0.0164,0.0036,4.49,False
 systemic,health inequity,1,61,0.0164,0.0036,4.49,False
+systemic,qualitative method,1,61,0.0164,0.0036,4.49,False
 systemic,process evaluation,1,61,0.0164,0.0036,4.49,False
 systemic,framework analysi,1,61,0.0164,0.0036,4.49,False
 systemic,organisational change,1,61,0.0164,0.0036,4.49,False
-systemic,qualitative method,1,61,0.0164,0.0036,4.49,False
-systemic,systems approach,1,61,0.0164,0.0036,4.49,False
 systemic,intervention study,1,61,0.0164,0.0036,4.49,False
-systemic,health care reform,1,61,0.0164,0.0036,4.49,False
+systemic,systems approach,1,61,0.0164,0.0036,4.49,False
 systemic,realist evaluation,1,61,0.0164,0.0036,4.49,False
-systemic,organizational innovation,1,61,0.0164,0.0036,4.49,False
+systemic,health care reform,1,61,0.0164,0.0036,4.49,False
 systemic,realist review,1,61,0.0164,0.0036,4.49,False
+systemic,organizational innovation,1,61,0.0164,0.0036,4.49,False
 systemic,middle-range theory,1,61,0.0164,0.0036,4.49,False
 systemic,innovation,1,61,0.0164,0.0036,4.49,False
-systemic,hiv services integration,1,61,0.0164,0.0036,4.49,False
 systemic,community planning and hiv service,1,61,0.0164,0.0036,4.49,False
-systemic,cbpr and community planning,1,61,0.0164,0.0036,4.49,False
-systemic,integration hiv prevention and treatment,1,61,0.0164,0.0036,4.49,False
 systemic,working across silo,1,61,0.0164,0.0036,4.49,False
+systemic,integration hiv prevention and treatment,1,61,0.0164,0.0036,4.49,False
+systemic,cbpr and community planning,1,61,0.0164,0.0036,4.49,False
+systemic,hiv services integration,1,61,0.0164,0.0036,4.49,False
+systemic,iot,1,61,0.0164,0.0036,4.49,False
 systemic,service design,1,61,0.0164,0.0036,4.49,False
 systemic,service delivery,1,61,0.0164,0.0036,4.49,False
 systemic,water and sanitation,1,61,0.0164,0.0036,4.49,False
-systemic,iot,1,61,0.0164,0.0036,4.49,False
-systemic,evidence-informed,1,61,0.0164,0.0036,4.49,False
-systemic,impact pathway,1,61,0.0164,0.0036,4.49,False
 systemic,disease,1,61,0.0164,0.0036,4.49,False
-systemic,animal health,1,61,0.0164,0.0036,4.49,False
+systemic,impact pathway,1,61,0.0164,0.0036,4.49,False
 systemic,global burden of animal disease,1,61,0.0164,0.0036,4.49,False
+systemic,evidence-informed,1,61,0.0164,0.0036,4.49,False
 systemic,gbad,1,61,0.0164,0.0036,4.49,False
-systemic,health promotion theory,1,61,0.0164,0.0036,4.49,False
-systemic,evaluation method,1,61,0.0164,0.0036,4.49,False
+systemic,animal health,1,61,0.0164,0.0036,4.49,False
 systemic,program evaluation,1,61,0.0164,0.0036,4.49,False
+systemic,evaluation method,1,61,0.0164,0.0036,4.49,False
 systemic,workplace,1,61,0.0164,0.0036,4.49,False
+systemic,health promotion theory,1,61,0.0164,0.0036,4.49,False
 systemic,education researcher,1,61,0.0164,0.0036,4.49,False
 systemic,evidence-informed policy and practice,1,61,0.0164,0.0036,4.49,False
-systemic,capacity,1,61,0.0164,0.0036,4.49,False
-systemic,feedback,1,61,0.0164,0.0036,4.49,False
 systemic,primary care,1,61,0.0164,0.0036,4.49,False
 systemic,paradigm,1,61,0.0164,0.0036,4.49,False
+systemic,capacity,1,61,0.0164,0.0036,4.49,False
+systemic,feedback,1,61,0.0164,0.0036,4.49,False
 systemic,settlement and integration,1,61,0.0164,0.0036,4.49,False
-systemic,system mapping,1,61,0.0164,0.0036,4.49,False
 systemic,immigration,1,61,0.0164,0.0036,4.49,False
+systemic,system mapping,1,61,0.0164,0.0036,4.49,False
 systemic,youth-generated policy,1,61,0.0164,0.0036,4.49,False
 systemic,collaborative conceptual modelling,1,61,0.0164,0.0036,4.49,False
-systemic,mining,1,61,0.0164,0.0036,4.49,False
-systemic,praxi,1,61,0.0164,0.0036,4.49,False
-systemic,science and technology study,1,61,0.0164,0.0036,4.49,False
 systemic,canada,1,61,0.0164,0.0036,4.49,False
-systemic,ecohealth,1,61,0.0164,0.0036,4.49,False
 systemic,ecuador,1,61,0.0164,0.0036,4.49,False
-systemic,readiness for adoption,1,61,0.0164,0.0036,4.49,False
-systemic,water quality testing,1,61,0.0164,0.0036,4.49,False
-systemic,microbial source tracking,1,61,0.0164,0.0036,4.49,False
+systemic,science and technology study,1,61,0.0164,0.0036,4.49,False
+systemic,ecohealth,1,61,0.0164,0.0036,4.49,False
+systemic,praxi,1,61,0.0164,0.0036,4.49,False
+systemic,mining,1,61,0.0164,0.0036,4.49,False
 systemic,molecular water test,1,61,0.0164,0.0036,4.49,False
+systemic,microbial source tracking,1,61,0.0164,0.0036,4.49,False
+systemic,water quality testing,1,61,0.0164,0.0036,4.49,False
+systemic,readiness for adoption,1,61,0.0164,0.0036,4.49,False
 systemic,stakeholder perception,1,61,0.0164,0.0036,4.49,False
 systemic,critical review,1,61,0.0164,0.0036,4.49,False
 systemic,knowledge-to-action,4,61,0.0656,0.0182,3.59,True
@@ -769,13 +769,13 @@ systemic,budgeting,1,61,0.0164,0.0073,2.25,False
 systemic,climate change adaptation,1,61,0.0164,0.0073,2.25,False
 systemic,transportation,1,61,0.0164,0.0073,2.25,False
 systemic,complex systems thinking,1,61,0.0164,0.0073,2.25,False
-systemic,qualitative,1,61,0.0164,0.0073,2.25,False
 systemic,childhood obesity,1,61,0.0164,0.0073,2.25,False
+systemic,qualitative,1,61,0.0164,0.0073,2.25,False
 systemic,engaged scholarship,1,61,0.0164,0.0073,2.25,False
-systemic,health technology assessment,1,61,0.0164,0.0073,2.25,False
 systemic,system thinking,1,61,0.0164,0.0073,2.25,False
-systemic,health information,1,61,0.0164,0.0073,2.25,False
+systemic,health technology assessment,1,61,0.0164,0.0073,2.25,False
 systemic,learning health system,1,61,0.0164,0.0073,2.25,False
+systemic,health information,1,61,0.0164,0.0073,2.25,False
 systemic,sustainable development knowledge,1,61,0.0164,0.0073,2.25,False
 systemic,sustainability knowledge,1,61,0.0164,0.0073,2.25,False
 systemic,framework,1,61,0.0164,0.0073,2.25,False
@@ -783,8 +783,8 @@ systemic,big data,1,61,0.0164,0.0073,2.25,False
 systemic,complexity science,1,61,0.0164,0.0073,2.25,False
 systemic,adaptation,1,61,0.0164,0.0073,2.25,False
 systemic,education research,1,61,0.0164,0.0073,2.25,False
-systemic,health systems integration,1,61,0.0164,0.0073,2.25,False
 systemic,shared mental model,1,61,0.0164,0.0073,2.25,False
+systemic,health systems integration,1,61,0.0164,0.0073,2.25,False
 systemic,science communication,1,61,0.0164,0.0073,2.25,False
 systemic,health systems strengthening,1,61,0.0164,0.0073,2.25,False
 systemic,developmental evaluation,1,61,0.0164,0.0073,2.25,False
@@ -800,13 +800,13 @@ systemic,public health,7,61,0.1148,0.0584,1.97,True
 systemic,complexity,5,61,0.082,0.0438,1.87,True
 systemic,research,2,61,0.0328,0.0219,1.5,False
 systemic,participation,1,61,0.0164,0.0109,1.5,False
-systemic,uk,1,61,0.0164,0.0109,1.5,False
 systemic,public health policy,1,61,0.0164,0.0109,1.5,False
+systemic,uk,1,61,0.0164,0.0109,1.5,False
 systemic,uncertainty,1,61,0.0164,0.0109,1.5,False
 systemic,knowledge to action,1,61,0.0164,0.0109,1.5,False
 systemic,knowledge intermediary,1,61,0.0164,0.0109,1.5,False
-systemic,transdisciplinary research,1,61,0.0164,0.0109,1.5,False
 systemic,integration,1,61,0.0164,0.0109,1.5,False
+systemic,transdisciplinary research,1,61,0.0164,0.0109,1.5,False
 systemic,capacity building,1,61,0.0164,0.0109,1.5,False
 systemic,place-based,1,61,0.0164,0.0109,1.5,False
 systemic,evidence-informed policymaking,1,61,0.0164,0.0109,1.5,False
@@ -844,225 +844,225 @@ unclassified,evidence-based medicine,2,67,0.0299,0.0073,4.09,False
 unclassified,politic,2,67,0.0299,0.0073,4.09,False
 unclassified,governance,2,67,0.0299,0.0073,4.09,False
 unclassified,clinical practice guideline,2,67,0.0299,0.0073,4.09,False
-unclassified,public health pharmacogenomic,1,67,0.0149,0.0036,4.09,False
+unclassified,genomics and society,1,67,0.0149,0.0036,4.09,False
+unclassified,communication study,1,67,0.0149,0.0036,4.09,False
 unclassified,social study of science and technology,1,67,0.0149,0.0036,4.09,False
+unclassified,public health pharmacogenomic,1,67,0.0149,0.0036,4.09,False
 unclassified,discourse analysi,1,67,0.0149,0.0036,4.09,False
 unclassified,genomics and business strategy,1,67,0.0149,0.0036,4.09,False
 unclassified,personalized medicine,1,67,0.0149,0.0036,4.09,False
-unclassified,communication study,1,67,0.0149,0.0036,4.09,False
-unclassified,genomics and society,1,67,0.0149,0.0036,4.09,False
-unclassified,talent indicator,1,67,0.0149,0.0036,4.09,False
 unclassified,talent identification,1,67,0.0149,0.0036,4.09,False
-unclassified,internal talent,1,67,0.0149,0.0036,4.09,False
 unclassified,talent,1,67,0.0149,0.0036,4.09,False
+unclassified,internal talent,1,67,0.0149,0.0036,4.09,False
+unclassified,talent indicator,1,67,0.0149,0.0036,4.09,False
 unclassified,business intelligence,1,67,0.0149,0.0036,4.09,False
-unclassified,media,1,67,0.0149,0.0036,4.09,False
-unclassified,social marketing,1,67,0.0149,0.0036,4.09,False
 unclassified,consumer attitude,1,67,0.0149,0.0036,4.09,False
+unclassified,social marketing,1,67,0.0149,0.0036,4.09,False
 unclassified,consumer choice,1,67,0.0149,0.0036,4.09,False
-unclassified,anxiety,1,67,0.0149,0.0036,4.09,False
-unclassified,screen,1,67,0.0149,0.0036,4.09,False
-unclassified,stroke,1,67,0.0149,0.0036,4.09,False
+unclassified,media,1,67,0.0149,0.0036,4.09,False
 unclassified,pathway,1,67,0.0149,0.0036,4.09,False
 unclassified,mood,1,67,0.0149,0.0036,4.09,False
+unclassified,stroke,1,67,0.0149,0.0036,4.09,False
 unclassified,depression,1,67,0.0149,0.0036,4.09,False
-unclassified,higher education institution,1,67,0.0149,0.0036,4.09,False
+unclassified,anxiety,1,67,0.0149,0.0036,4.09,False
+unclassified,screen,1,67,0.0149,0.0036,4.09,False
 unclassified,networked learning,1,67,0.0149,0.0036,4.09,False
-unclassified,universal health coverage,1,67,0.0149,0.0036,4.09,False
+unclassified,higher education institution,1,67,0.0149,0.0036,4.09,False
 unclassified,sustainable development goal,1,67,0.0149,0.0036,4.09,False
-unclassified,care home,1,67,0.0149,0.0036,4.09,False
+unclassified,universal health coverage,1,67,0.0149,0.0036,4.09,False
 unclassified,management,1,67,0.0149,0.0036,4.09,False
 unclassified,older people,1,67,0.0149,0.0036,4.09,False
-unclassified,evaluability assessment,1,67,0.0149,0.0036,4.09,False
+unclassified,care home,1,67,0.0149,0.0036,4.09,False
 unclassified,rapid qualitative research,1,67,0.0149,0.0036,4.09,False
+unclassified,evaluability assessment,1,67,0.0149,0.0036,4.09,False
 unclassified,strategy,1,67,0.0149,0.0036,4.09,False
 unclassified,ceo,1,67,0.0149,0.0036,4.09,False
 unclassified,motive,1,67,0.0149,0.0036,4.09,False
-unclassified,predictive simulation modeling,1,67,0.0149,0.0036,4.09,False
 unclassified,narrative analysi,1,67,0.0149,0.0036,4.09,False
 unclassified,collaborative knowledge-making,1,67,0.0149,0.0036,4.09,False
-unclassified,wetland,1,67,0.0149,0.0036,4.09,False
-unclassified,watershed,1,67,0.0149,0.0036,4.09,False
+unclassified,predictive simulation modeling,1,67,0.0149,0.0036,4.09,False
 unclassified,pacific,1,67,0.0149,0.0036,4.09,False
+unclassified,wetland,1,67,0.0149,0.0036,4.09,False
 unclassified,determinants of health,1,67,0.0149,0.0036,4.09,False
-unclassified,health communication,1,67,0.0149,0.0036,4.09,False
-unclassified,radiation therapy,1,67,0.0149,0.0036,4.09,False
-unclassified,clinical decision support tool,1,67,0.0149,0.0036,4.09,False
+unclassified,watershed,1,67,0.0149,0.0036,4.09,False
 unclassified,point-of-care tool,1,67,0.0149,0.0036,4.09,False
-unclassified,academic,1,67,0.0149,0.0036,4.09,False
+unclassified,radiation therapy,1,67,0.0149,0.0036,4.09,False
+unclassified,health communication,1,67,0.0149,0.0036,4.09,False
+unclassified,clinical decision support tool,1,67,0.0149,0.0036,4.09,False
 unclassified,academic evidence,1,67,0.0149,0.0036,4.09,False
-unclassified,national health programme,1,67,0.0149,0.0036,4.09,False
+unclassified,academic,1,67,0.0149,0.0036,4.09,False
 unclassified,india,1,67,0.0149,0.0036,4.09,False
+unclassified,national health programme,1,67,0.0149,0.0036,4.09,False
 unclassified,neoliberalism,1,67,0.0149,0.0036,4.09,False
 unclassified,trade and health,1,67,0.0149,0.0036,4.09,False
 unclassified,political economy approach,1,67,0.0149,0.0036,4.09,False
 unclassified,teachers use of evidence,1,67,0.0149,0.0036,4.09,False
-unclassified,interactivity,1,67,0.0149,0.0036,4.09,False
 unclassified,utilization,1,67,0.0149,0.0036,4.09,False
+unclassified,interactivity,1,67,0.0149,0.0036,4.09,False
 unclassified,digital technology and social media,1,67,0.0149,0.0036,4.09,False
-unclassified,policy change,1,67,0.0149,0.0036,4.09,False
-unclassified,youth,1,67,0.0149,0.0036,4.09,False
-unclassified,early intervention,1,67,0.0149,0.0036,4.09,False
 unclassified,psychiatric diagnosi,1,67,0.0149,0.0036,4.09,False
-unclassified,tourism and climate change reality,1,67,0.0149,0.0036,4.09,False
-unclassified,knowledge-action relationship,1,67,0.0149,0.0036,4.09,False
-unclassified,knowledge and its application,1,67,0.0149,0.0036,4.09,False
+unclassified,policy change,1,67,0.0149,0.0036,4.09,False
+unclassified,early intervention,1,67,0.0149,0.0036,4.09,False
+unclassified,youth,1,67,0.0149,0.0036,4.09,False
 unclassified,destination governance,1,67,0.0149,0.0036,4.09,False
-unclassified,workforce,1,67,0.0149,0.0036,4.09,False
+unclassified,tourism and climate change reality,1,67,0.0149,0.0036,4.09,False
+unclassified,knowledge and its application,1,67,0.0149,0.0036,4.09,False
+unclassified,knowledge-action relationship,1,67,0.0149,0.0036,4.09,False
 unclassified,government,1,67,0.0149,0.0036,4.09,False
 unclassified,nutritionist,1,67,0.0149,0.0036,4.09,False
-unclassified,desistance,1,67,0.0149,0.0036,4.09,False
-unclassified,justice-involved,1,67,0.0149,0.0036,4.09,False
-unclassified,criminal behavior,1,67,0.0149,0.0036,4.09,False
-unclassified,crime,1,67,0.0149,0.0036,4.09,False
+unclassified,workforce,1,67,0.0149,0.0036,4.09,False
 unclassified,offender,1,67,0.0149,0.0036,4.09,False
-unclassified,treatment,1,67,0.0149,0.0036,4.09,False
-unclassified,risk-need-responsivity,1,67,0.0149,0.0036,4.09,False
-unclassified,rehabilitation,1,67,0.0149,0.0036,4.09,False
-unclassified,correction,1,67,0.0149,0.0036,4.09,False
 unclassified,history,1,67,0.0149,0.0036,4.09,False
+unclassified,rehabilitation,1,67,0.0149,0.0036,4.09,False
+unclassified,desistance,1,67,0.0149,0.0036,4.09,False
+unclassified,criminal behavior,1,67,0.0149,0.0036,4.09,False
+unclassified,risk-need-responsivity,1,67,0.0149,0.0036,4.09,False
+unclassified,correction,1,67,0.0149,0.0036,4.09,False
+unclassified,treatment,1,67,0.0149,0.0036,4.09,False
+unclassified,crime,1,67,0.0149,0.0036,4.09,False
+unclassified,justice-involved,1,67,0.0149,0.0036,4.09,False
 unclassified,health reform,1,67,0.0149,0.0036,4.09,False
 unclassified,health system leadership,1,67,0.0149,0.0036,4.09,False
 unclassified,leadership competency,1,67,0.0149,0.0036,4.09,False
-unclassified,perspectivism,1,67,0.0149,0.0036,4.09,False
-unclassified,realism,1,67,0.0149,0.0036,4.09,False
-unclassified,deliberation,1,67,0.0149,0.0036,4.09,False
-unclassified,philosophy,1,67,0.0149,0.0036,4.09,False
 unclassified,epistemology,1,67,0.0149,0.0036,4.09,False
+unclassified,realism,1,67,0.0149,0.0036,4.09,False
+unclassified,philosophy,1,67,0.0149,0.0036,4.09,False
+unclassified,deliberation,1,67,0.0149,0.0036,4.09,False
+unclassified,perspectivism,1,67,0.0149,0.0036,4.09,False
 unclassified,academic research policy,1,67,0.0149,0.0036,4.09,False
 unclassified,complex social system,1,67,0.0149,0.0036,4.09,False
-unclassified,financing,1,67,0.0149,0.0036,4.09,False
-unclassified,multisector,1,67,0.0149,0.0036,4.09,False
 unclassified,nutrition,1,67,0.0149,0.0036,4.09,False
+unclassified,multisector,1,67,0.0149,0.0036,4.09,False
+unclassified,financing,1,67,0.0149,0.0036,4.09,False
 unclassified,child development,1,67,0.0149,0.0036,4.09,False
 unclassified,child welfare,1,67,0.0149,0.0036,4.09,False
 unclassified,delivery trajectory,1,67,0.0149,0.0036,4.09,False
 unclassified,public service delivery,1,67,0.0149,0.0036,4.09,False
-unclassified,philippine schools oversea,1,67,0.0149,0.0036,4.09,False
-unclassified,school leadership qualification,1,67,0.0149,0.0036,4.09,False
 unclassified,core competency,1,67,0.0149,0.0036,4.09,False
 unclassified,emulating attribute,1,67,0.0149,0.0036,4.09,False
+unclassified,philippine schools oversea,1,67,0.0149,0.0036,4.09,False
+unclassified,school leadership qualification,1,67,0.0149,0.0036,4.09,False
+unclassified,measurement instrument,1,67,0.0149,0.0036,4.09,False
+unclassified,instrumental knowledge utilisation,1,67,0.0149,0.0036,4.09,False
 unclassified,evidence-based policy making,1,67,0.0149,0.0036,4.09,False
 unclassified,meta-evaluation,1,67,0.0149,0.0036,4.09,False
-unclassified,instrumental knowledge utilisation,1,67,0.0149,0.0036,4.09,False
-unclassified,measurement instrument,1,67,0.0149,0.0036,4.09,False
 unclassified,knowledge as an actor in a network,1,67,0.0149,0.0036,4.09,False
-unclassified,ethical education,1,67,0.0149,0.0036,4.09,False
-unclassified,model one and two,1,67,0.0149,0.0036,4.09,False
 unclassified,ethics behavior,1,67,0.0149,0.0036,4.09,False
-unclassified,ethic as knowledge,1,67,0.0149,0.0036,4.09,False
 unclassified,learning approach,1,67,0.0149,0.0036,4.09,False
+unclassified,model one and two,1,67,0.0149,0.0036,4.09,False
+unclassified,ethical education,1,67,0.0149,0.0036,4.09,False
+unclassified,ethic as knowledge,1,67,0.0149,0.0036,4.09,False
 unclassified,comparative study,1,67,0.0149,0.0036,4.09,False
 unclassified,systems analysi,1,67,0.0149,0.0036,4.09,False
 unclassified,data use,1,67,0.0149,0.0036,4.09,False
-unclassified,research practice partnership,1,67,0.0149,0.0036,4.09,False
 unclassified,science of learning,1,67,0.0149,0.0036,4.09,False
+unclassified,research practice partnership,1,67,0.0149,0.0036,4.09,False
 unclassified,training,1,67,0.0149,0.0036,4.09,False
 unclassified,health care,1,67,0.0149,0.0036,4.09,False
 unclassified,health service,1,67,0.0149,0.0036,4.09,False
-unclassified,health system performance,1,67,0.0149,0.0036,4.09,False
 unclassified,inter-organizational relation,1,67,0.0149,0.0036,4.09,False
+unclassified,health system performance,1,67,0.0149,0.0036,4.09,False
 unclassified,public engagement,1,67,0.0149,0.0036,4.09,False
-unclassified,knowledge translation service,1,67,0.0149,0.0036,4.09,False
 unclassified,synthesi,1,67,0.0149,0.0036,4.09,False
 unclassified,knowledge translation tool,1,67,0.0149,0.0036,4.09,False
+unclassified,knowledge translation service,1,67,0.0149,0.0036,4.09,False
 unclassified,rent control,1,67,0.0149,0.0036,4.09,False
 unclassified,ecosystem-based management,1,67,0.0149,0.0036,4.09,False
-unclassified,msy,1,67,0.0149,0.0036,4.09,False
 unclassified,psychology,1,67,0.0149,0.0036,4.09,False
-unclassified,behavioural science,1,67,0.0149,0.0036,4.09,False
+unclassified,msy,1,67,0.0149,0.0036,4.09,False
 unclassified,fishery,1,67,0.0149,0.0036,4.09,False
+unclassified,behavioural science,1,67,0.0149,0.0036,4.09,False
 unclassified,local government,1,67,0.0149,0.0036,4.09,False
 unclassified,"decision support, clinical",1,67,0.0149,0.0036,4.09,False
 unclassified,organisational research capacity,1,67,0.0149,0.0036,4.09,False
-unclassified,individual research capacity,1,67,0.0149,0.0036,4.09,False
 unclassified,organisational research use,1,67,0.0149,0.0036,4.09,False
-unclassified,theory of change,1,67,0.0149,0.0036,4.09,False
-unclassified,children’s community,1,67,0.0149,0.0036,4.09,False
+unclassified,individual research capacity,1,67,0.0149,0.0036,4.09,False
 unclassified,maturity matrix,1,67,0.0149,0.0036,4.09,False
+unclassified,theory of change,1,67,0.0149,0.0036,4.09,False
 unclassified,system change,1,67,0.0149,0.0036,4.09,False
+unclassified,children’s community,1,67,0.0149,0.0036,4.09,False
 unclassified,school principal,1,67,0.0149,0.0036,4.09,False
-unclassified,work,1,67,0.0149,0.0036,4.09,False
 unclassified,work intensification,1,67,0.0149,0.0036,4.09,False
+unclassified,work,1,67,0.0149,0.0036,4.09,False
+unclassified,policy and practice,1,67,0.0149,0.0036,4.09,False
 unclassified,stakeholder involvement,1,67,0.0149,0.0036,4.09,False
 unclassified,use of research evidence,1,67,0.0149,0.0036,4.09,False
-unclassified,policy and practice,1,67,0.0149,0.0036,4.09,False
-unclassified,policy instrument,1,67,0.0149,0.0036,4.09,False
-unclassified,data readiness,1,67,0.0149,0.0036,4.09,False
 unclassified,digital-era governance,1,67,0.0149,0.0036,4.09,False
 unclassified,policy design,1,67,0.0149,0.0036,4.09,False
-unclassified,academic research,1,67,0.0149,0.0036,4.09,False
-unclassified,research user,1,67,0.0149,0.0036,4.09,False
+unclassified,data readiness,1,67,0.0149,0.0036,4.09,False
+unclassified,policy instrument,1,67,0.0149,0.0036,4.09,False
 unclassified,context,1,67,0.0149,0.0036,4.09,False
 unclassified,academic literature,1,67,0.0149,0.0036,4.09,False
-unclassified,cultural diplomacy,1,67,0.0149,0.0036,4.09,False
+unclassified,research user,1,67,0.0149,0.0036,4.09,False
+unclassified,academic research,1,67,0.0149,0.0036,4.09,False
 unclassified,knowledge monopile,1,67,0.0149,0.0036,4.09,False
-unclassified,cultural organization,1,67,0.0149,0.0036,4.09,False
+unclassified,cultural diplomacy,1,67,0.0149,0.0036,4.09,False
 unclassified,sticky,1,67,0.0149,0.0036,4.09,False
+unclassified,cultural organization,1,67,0.0149,0.0036,4.09,False
 unclassified,knowledge absorptive capacity model,1,67,0.0149,0.0036,4.09,False
-unclassified,research publishing,1,67,0.0149,0.0036,4.09,False
-unclassified,research communication,1,67,0.0149,0.0036,4.09,False
 unclassified,grey literature,1,67,0.0149,0.0036,4.09,False
-unclassified,delphi method,1,67,0.0149,0.0036,4.09,False
-unclassified,dematel,1,67,0.0149,0.0036,4.09,False
-unclassified,fuzzy set theory,1,67,0.0149,0.0036,4.09,False
+unclassified,research communication,1,67,0.0149,0.0036,4.09,False
+unclassified,research publishing,1,67,0.0149,0.0036,4.09,False
 unclassified,renewable energy,1,67,0.0149,0.0036,4.09,False
+unclassified,delphi method,1,67,0.0149,0.0036,4.09,False
 unclassified,photovoltaic system,1,67,0.0149,0.0036,4.09,False
+unclassified,fuzzy set theory,1,67,0.0149,0.0036,4.09,False
+unclassified,dematel,1,67,0.0149,0.0036,4.09,False
 unclassified,community participation,1,67,0.0149,0.0036,4.09,False
 unclassified,climate change governance,1,67,0.0149,0.0036,4.09,False
-unclassified,factors affecting knowledge adoption,1,67,0.0149,0.0036,4.09,False
 unclassified,models of knowledge adoption,1,67,0.0149,0.0036,4.09,False
 unclassified,knowledge adoption,1,67,0.0149,0.0036,4.09,False
+unclassified,factors affecting knowledge adoption,1,67,0.0149,0.0036,4.09,False
 unclassified,delphi process,1,67,0.0149,0.0036,4.09,False
 unclassified,delivery of healthcare,1,67,0.0149,0.0036,4.09,False
 unclassified,telemedicine,1,67,0.0149,0.0036,4.09,False
 unclassified,"theories, models, and framework",1,67,0.0149,0.0036,4.09,False
+unclassified,lean deployment,1,67,0.0149,0.0036,4.09,False
 unclassified,large system transformation,1,67,0.0149,0.0036,4.09,False
 unclassified,healthcare,1,67,0.0149,0.0036,4.09,False
-unclassified,lean deployment,1,67,0.0149,0.0036,4.09,False
+unclassified,stakeholder participation,1,67,0.0149,0.0036,4.09,False
 unclassified,group concept mapping,1,67,0.0149,0.0036,4.09,False
 unclassified,healthy aging,1,67,0.0149,0.0036,4.09,False
 unclassified,health personnel,1,67,0.0149,0.0036,4.09,False
-unclassified,stakeholder participation,1,67,0.0149,0.0036,4.09,False
-unclassified,recreational drug,1,67,0.0149,0.0036,4.09,False
+unclassified,risk network,1,67,0.0149,0.0036,4.09,False
 unclassified,clubbing traveler,1,67,0.0149,0.0036,4.09,False
+unclassified,recreational drug,1,67,0.0149,0.0036,4.09,False
 unclassified,binge drinking,1,67,0.0149,0.0036,4.09,False
 unclassified,nightlife tourism,1,67,0.0149,0.0036,4.09,False
-unclassified,risk network,1,67,0.0149,0.0036,4.09,False
 unclassified,biodiversity policy,1,67,0.0149,0.0036,4.09,False
+unclassified,population health,1,67,0.0149,0.0036,4.09,False
+unclassified,built environment,1,67,0.0149,0.0036,4.09,False
+unclassified,senior,1,67,0.0149,0.0036,4.09,False
 unclassified,elderly fall,1,67,0.0149,0.0036,4.09,False
 unclassified,intersectoral action,1,67,0.0149,0.0036,4.09,False
-unclassified,senior,1,67,0.0149,0.0036,4.09,False
-unclassified,built environment,1,67,0.0149,0.0036,4.09,False
-unclassified,population health,1,67,0.0149,0.0036,4.09,False
 unclassified,integrated health promotion,1,67,0.0149,0.0036,4.09,False
-unclassified,network analysi,1,67,0.0149,0.0036,4.09,False
 unclassified,policy and implementation,1,67,0.0149,0.0036,4.09,False
-unclassified,municipality,1,67,0.0149,0.0036,4.09,False
 unclassified,evidence-based guideline,1,67,0.0149,0.0036,4.09,False
-unclassified,ai adoption,1,67,0.0149,0.0036,4.09,False
-unclassified,stem higher education,1,67,0.0149,0.0036,4.09,False
+unclassified,network analysi,1,67,0.0149,0.0036,4.09,False
+unclassified,municipality,1,67,0.0149,0.0036,4.09,False
 unclassified,future-proof curriculum,1,67,0.0149,0.0036,4.09,False
 unclassified,unified policy framework,1,67,0.0149,0.0036,4.09,False
-unclassified,beginning teacher,1,67,0.0149,0.0036,4.09,False
+unclassified,stem higher education,1,67,0.0149,0.0036,4.09,False
+unclassified,ai adoption,1,67,0.0149,0.0036,4.09,False
 unclassified,teacher education,1,67,0.0149,0.0036,4.09,False
-unclassified,job satisfaction,1,67,0.0149,0.0036,4.09,False
+unclassified,beginning teacher,1,67,0.0149,0.0036,4.09,False
 unclassified,teacher competency,1,67,0.0149,0.0036,4.09,False
+unclassified,job satisfaction,1,67,0.0149,0.0036,4.09,False
 unclassified,health-enhancing physical activity,1,67,0.0149,0.0036,4.09,False
 unclassified,policymaking,3,67,0.0448,0.0146,3.07,True
 unclassified,social work,2,67,0.0299,0.0109,2.73,False
 unclassified,evidence-informed policymaking,2,67,0.0299,0.0109,2.73,False
 unclassified,research evidence,2,67,0.0299,0.0109,2.73,False
-unclassified,south africa,2,67,0.0299,0.0109,2.73,False
 unclassified,evidence-informed decision making,2,67,0.0299,0.0109,2.73,False
+unclassified,south africa,2,67,0.0299,0.0109,2.73,False
 unclassified,evidence-based policymaking,2,67,0.0299,0.0109,2.73,False
 unclassified,research use,5,67,0.0746,0.0328,2.27,True
 unclassified,electric vehicle,2,67,0.0299,0.0146,2.04,False
 unclassified,systematic review,2,67,0.0299,0.0146,2.04,False
 unclassified,education,2,67,0.0299,0.0146,2.04,False
 unclassified,research utilisation,2,67,0.0299,0.0146,2.04,False
-unclassified,diffusion of innovation,1,67,0.0149,0.0073,2.04,False
 unclassified,transportation,1,67,0.0149,0.0073,2.04,False
+unclassified,diffusion of innovation,1,67,0.0149,0.0073,2.04,False
 unclassified,developmental evaluation,1,67,0.0149,0.0073,2.04,False
 unclassified,action framework,1,67,0.0149,0.0073,2.04,False
 unclassified,africa,1,67,0.0149,0.0073,2.04,False
@@ -1078,10 +1078,10 @@ unclassified,technology,1,67,0.0149,0.0073,2.04,False
 unclassified,evaluation use,1,67,0.0149,0.0073,2.04,False
 unclassified,complexity science,1,67,0.0149,0.0073,2.04,False
 unclassified,budgeting,1,67,0.0149,0.0073,2.04,False
-unclassified,professional learning,1,67,0.0149,0.0073,2.04,False
 unclassified,learning,1,67,0.0149,0.0073,2.04,False
-unclassified,health systems integration,1,67,0.0149,0.0073,2.04,False
+unclassified,professional learning,1,67,0.0149,0.0073,2.04,False
 unclassified,shared mental model,1,67,0.0149,0.0073,2.04,False
+unclassified,health systems integration,1,67,0.0149,0.0073,2.04,False
 unclassified,science communication,1,67,0.0149,0.0073,2.04,False
 unclassified,economic,1,67,0.0149,0.0073,2.04,False
 unclassified,big data,1,67,0.0149,0.0073,2.04,False

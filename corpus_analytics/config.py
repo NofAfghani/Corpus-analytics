@@ -69,6 +69,10 @@ class Config:
     mixed_threshold: float = 0.6
     screening: ScreeningRule = field(default_factory=ScreeningRule)
     extra_stopwords: list[str] = field(default_factory=lambda: list(DEFAULT_EXTRA_STOPWORDS))
+    # Optional shortlist for the `vocab` stage: {tier name -> corpus keywords
+    # judged relevant to the construct}. Purely a reporting grouping - it does
+    # not affect the `run` pipeline.
+    vocab_screen: dict[str, list[str]] = field(default_factory=dict)
     column_aliases: dict[str, list[str]] = field(
         default_factory=lambda: {k: list(v) for k, v in DEFAULT_COLUMN_ALIASES.items()}
     )
@@ -97,6 +101,11 @@ class Config:
             )
         if not 0 < self.mixed_threshold <= 1:
             raise ValueError("config: 'mixed_threshold' must be in (0, 1].")
+        for tier, terms in self.vocab_screen.items():
+            if not isinstance(terms, list):
+                raise ValueError(
+                    f"config: 'vocab_screen.{tier}' must be a list of terms."
+                )
 
 
 def load_config(path: str | Path) -> Config:
@@ -122,6 +131,9 @@ def load_config(path: str | Path) -> Config:
         mixed_threshold=float(raw.get("mixed_threshold", 0.6)),
         screening=screening,
         extra_stopwords=list(raw.get("extra_stopwords", DEFAULT_EXTRA_STOPWORDS)),
+        # Not coerced with list(): a bare string would silently become a list
+        # of characters. validate() rejects non-lists instead.
+        vocab_screen=dict(raw.get("vocab_screen") or {}),
         column_aliases={
             k: list(v)
             for k, v in (raw.get("column_aliases") or DEFAULT_COLUMN_ALIASES).items()

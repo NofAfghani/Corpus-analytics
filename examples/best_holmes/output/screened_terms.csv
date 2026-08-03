@@ -1,0 +1,111 @@
+tier,keyword,author_kw_papers,index_kw_papers,max_papers,pct_of_corpus,in_existing_cluster
+1_core,policy making,0,30,30,8.1,False
+1_core,knowledge mobilisation,25,2,25,6.7,False
+1_core,knowledge translation,23,2,23,6.2,False
+1_core,evidence-based policy,16,0,16,4.3,True
+1_core,research impact,13,3,13,3.5,False
+1_core,information dissemination,0,13,13,3.5,False
+1_core,knowledge exchange,12,7,12,3.2,False
+1_core,evidence use,12,1,12,3.2,False
+1_core,knowledge mobilization,9,0,9,2.4,False
+1_core,knowledge transfer,9,4,9,2.4,False
+1_core,research use,9,1,9,2.4,False
+1_core,policy development,0,6,6,1.6,False
+1_core,knowledge-to-action,5,0,5,1.3,False
+1_core,policy analysi,2,5,5,1.3,False
+1_core,dissemination,5,0,5,1.3,False
+1_core,integrated knowledge translation,4,0,4,1.1,False
+1_core,evidence-informed practice,4,0,4,1.1,False
+1_core,policymaking,4,0,4,1.1,False
+1_core,policy-making,4,0,4,1.1,False
+1_core,knowledge to action,3,0,3,0.8,False
+1_core,knowledge integration,3,0,3,0.8,False
+1_core,research evidence,3,0,3,0.8,False
+1_core,evidence-informed decision-making,3,1,3,0.8,False
+1_core,evidence-informed decision making,3,0,3,0.8,False
+1_core,evidence-based policymaking,3,1,3,0.8,False
+1_core,research policy,2,3,3,0.8,False
+1_core,academic-policy engagement,3,0,3,0.8,False
+1_core,public health policy,3,0,3,0.8,False
+1_core,information use,0,3,3,0.8,False
+1_core,professional knowledge,0,3,3,0.8,False
+1_core,mobilisation,1,2,2,0.5,False
+1_core,policy implementation,1,2,2,0.5,False
+1_core,science policy,1,2,2,0.5,False
+1_core,science communication,2,0,2,0.5,False
+2_mechanism,implementation,13,1,13,3.5,False
+2_mechanism,diffusion of innovation,2,13,13,3.5,False
+2_mechanism,knowledge management,5,13,13,3.5,False
+2_mechanism,co-production,11,2,11,3.0,False
+2_mechanism,research personnel,0,10,10,2.7,False
+2_mechanism,stakeholder engagement,4,9,9,2.4,False
+2_mechanism,capacity building,3,7,7,1.9,False
+2_mechanism,knowledge broker,6,1,6,1.6,False
+2_mechanism,knowledge brokering,6,0,6,1.6,False
+2_mechanism,participatory research,3,6,6,1.6,False
+2_mechanism,participatory approach,0,6,6,1.6,False
+2_mechanism,implementation science,4,6,6,1.6,False
+2_mechanism,governance approach,0,5,5,1.3,False
+2_mechanism,institutional framework,0,5,5,1.3,False
+2_mechanism,scientist,0,5,5,1.3,False
+2_mechanism,knowledge intermediary,3,0,3,0.8,False
+2_mechanism,embedded research,3,0,3,0.8,False
+2_mechanism,stakeholder participation,1,3,3,0.8,False
+2_mechanism,community-based participatory research,0,3,3,0.8,False
+2_mechanism,transdisciplinary research,3,1,3,0.8,False
+2_mechanism,intersectoral collaboration,0,3,3,0.8,False
+2_mechanism,interinstitutional relation,0,3,3,0.8,False
+2_mechanism,interdisciplinary communication,0,3,3,0.8,False
+2_mechanism,collaborative research,2,0,2,0.5,False
+2_mechanism,research capacity,2,0,2,0.5,False
+2_mechanism,what works centre,2,0,2,0.5,False
+2_mechanism,health technology assessment,2,1,2,0.5,False
+3_domain,evidence based practice,0,23,23,6.2,False
+3_domain,health services research,2,22,22,5.9,False
+3_domain,translational research,2,20,20,5.4,False
+3_domain,evidence based medicine,0,16,16,4.3,False
+3_domain,translational medical research,0,16,16,4.3,False
+3_domain,evidence-based practice,8,11,11,3.0,False
+3_domain,evidence-based medicine,2,11,11,3.0,False
+3_domain,practice guideline,0,11,11,3.0,False
+3_domain,clinical practice guideline,2,3,3,0.8,False
+3_domain,translational medicine,0,2,2,0.5,False
+3_domain,health research,2,1,2,0.5,False
+3_domain,practice gap,0,2,2,0.5,False
+4_generic,health care policy,1,43,43,11.6,False
+4_generic,health policy,6,38,38,10.2,False
+4_generic,decision making,0,36,36,9.7,False
+4_generic,knowledge,5,34,34,9.2,False
+4_generic,policy,17,11,17,4.6,False
+4_generic,learning,2,16,16,4.3,False
+4_generic,cooperative behavior,0,16,16,4.3,False
+4_generic,cooperation,0,15,15,4.0,False
+4_generic,evidence,12,1,12,3.2,False
+4_generic,government,1,12,12,3.2,False
+4_generic,stakeholder,0,11,11,3.0,False
+4_generic,public policy,5,9,9,2.4,False
+4_generic,decision-making,7,0,7,1.9,False
+4_generic,impact,7,1,7,1.9,False
+4_generic,trust,1,5,5,1.3,False
+4_generic,partnership,5,0,5,1.3,False
+4_generic,collaboration,5,0,5,1.3,False
+4_generic,medical decision making,0,4,4,1.1,False
+4_generic,network,4,1,4,1.1,False
+4_generic,clinical decision making,0,3,3,0.8,False
+4_generic,uncertainty,3,1,3,0.8,False
+4_generic,engagement,2,0,2,0.5,False
+4_generic,wicked problem,2,0,2,0.5,False
+4_generic,local government,1,2,2,0.5,False
+4_generic,public sector,0,2,2,0.5,False
+4_generic,public service,1,2,2,0.5,False
+5_systems,systems thinking,33,3,33,8.9,False
+5_systems,systems analysi,1,17,17,4.6,False
+5_systems,complexity,12,1,12,3.2,False
+5_systems,feedback system,0,6,6,1.6,False
+5_systems,complex adaptive system,4,1,4,1.1,False
+5_systems,systems integration,0,4,4,1.1,False
+5_systems,systems change,3,0,3,0.8,False
+5_systems,system theory,0,3,3,0.8,False
+5_systems,adaptive management,1,3,3,0.8,False
+5_systems,complexity science,2,0,2,0.5,False
+5_systems,systems theory,0,2,2,0.5,False
